@@ -1,0 +1,1042 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TAAM Jewellery & Gifts | Anti-Tarnish Gold Jewellery & Handmade Blooms</title>
+  <meta name="description" content="Discover TAAM Jewellery & Gifts: Premium 18K Anti-Tarnish, Waterproof & Hypoallergenic Artificial Jewellery paired with Handcrafted Velvet Pipe Cleaner Blooms & Luxury Gift Hampers.">
+  <meta name="keywords" content="Taam Jewellery, anti-tarnish jewellery, waterproof gold jewellery, artificial jewellery, pipe cleaner flowers, gift hampers, luxury gifts">
+  
+  <!-- Open Graph / Meta -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="TAAM Jewellery & Gifts | Where Timeless Jewellery Meets Handmade Blooms">
+  <meta property="og:description" content="Premium 18K Anti-Tarnish Waterproof Jewellery & Bespoke Handcrafted Floral Gift Hampers.">
+  <meta property="og:image" content="assets/images/hero-banner.jpg">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/jpeg" href="assets/images/logo.jpg">
+
+  <!-- Google Fonts: Cinzel, Playfair Display & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3 CSS & Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <!-- Custom Design System & Components CSS -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+</head>
+<body>
+
+  <!-- Subtle Grain Texture Overlay -->
+  <div class="taam-luxury-noise"></div>
+
+  <!-- Announcement Bar -->
+  <aside class="taam-announcement-bar text-center py-2" aria-label="Announcement">
+    <div class="container d-flex justify-content-center align-items-center flex-wrap gap-2">
+      <span><span class="badge-gold-sparkle">✨ 100% Waterproof</span> 18K Anti-Tarnish Real Gold Plating • Free Handmade Bloom Gift Card on ₹999+</span>
+      <a href="https://www.instagram.com/taam_jewellery.gifts" target="_blank" rel="noopener" class="text-decoration-underline ms-2 text-warning font-monospace small">
+        <i class="bi bi-instagram me-1"></i>Follow @taam_jewellery.gifts
+      </a>
+    </div>
+  </aside>
+
+  <!-- Luxury Sticky Navbar -->
+  <header>
+    <nav class="navbar navbar-expand-lg taam-navbar" aria-label="Main Navigation">
+    <div class="container">
+      <!-- Brand Logo & Tagline -->
+      <a class="navbar-brand navbar-brand-wrapper" href="#">
+        <img src="assets/images/logo.jpg" alt="TAAM Jewellery & Gifts Logo" class="brand-logo-img">
+        <div>
+          <h1 class="brand-name-title font-serif">TAAM</h1>
+          <span class="brand-tagline-sub">Jewellery & Gifts</span>
+        </div>
+      </a>
+
+      <!-- Mobile Toggler -->
+      <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#taamNavContent" aria-controls="taamNavContent" aria-expanded="false" aria-label="Toggle navigation">
+        <i class="bi bi-list fs-2 text-dark"></i>
+      </button>
+
+      <!-- Nav Links & Actions -->
+      <div class="collapse navbar-collapse" id="taamNavContent">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-2 text-center">
+          <li class="nav-item">
+            <a class="nav-link taam-nav-link active" href="#taam-hero">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link taam-nav-link" href="#taam-categories">Collections</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link taam-nav-link" href="#taam-spotlight">Featured Piece</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link taam-nav-link" href="#taam-products">Shop Jewellery</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link taam-nav-link" href="#taam-hamper-builder">Hamper Studio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link taam-nav-link" href="#taam-durability">Anti-Tarnish Test</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link taam-nav-link" href="#taam-reviews">Reviews</a>
+          </li>
+        </ul>
+
+        <!-- Right Action Buttons -->
+        <div class="d-flex align-items-center justify-content-center gap-3">
+          <!-- Currency Selector -->
+          <div class="d-inline-block">
+            <label for="currency-selector" class="visually-hidden">Select Currency</label>
+            <select class="form-select form-select-sm border-warning-subtle shadow-none font-sans" id="currency-selector" aria-label="Currency Selector" style="font-size: 0.8rem; border-radius: 20px; font-weight: 600;">
+              <option value="INR" selected>₹ INR</option>
+              <option value="USD">$ USD</option>
+            </select>
+          </div>
+
+          <!-- Search Button Trigger -->
+          <button class="nav-action-btn" data-bs-toggle="modal" data-bs-target="#taamSearchModal" aria-label="Search">
+            <i class="bi bi-search"></i>
+          </button>
+
+          <!-- Wishlist Button -->
+          <button class="nav-action-btn" onclick="document.getElementById('taam-products').scrollIntoView({behavior:'smooth'});" aria-label="Wishlist">
+            <i class="bi bi-heart"></i>
+            <span class="action-count-badge wishlist-count-badge">0</span>
+          </button>
+
+          <!-- Shopping Cart Drawer Trigger -->
+          <button class="nav-action-btn" data-bs-toggle="offcanvas" data-bs-target="#taamCartDrawer" aria-label="Shopping Cart">
+            <i class="bi bi-bag"></i>
+            <span class="action-count-badge cart-count-badge">0</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+  </header>
+
+  <!-- SECTION 1: LUXURY HERO SECTION -->
+  <main>
+  <section class="taam-hero-section" id="taam-hero">
+    <div class="container">
+      <div class="row align-items-center gy-5">
+        
+        <!-- Left Hero Copy -->
+        <div class="col-lg-6 hero-content-col">
+          <div class="hero-pill-badge">
+            <i class="bi bi-stars"></i> Where Timeless Jewellery Meets Handmade Blooms
+          </div>
+          <h1 class="hero-title-main font-serif">
+            Drench in Luxury with <span class="gold-highlight">Anti-Tarnish</span> 18K Gold & Forever Blooms
+          </h1>
+          <p class="hero-desc">
+            Indulge in waterproof, hypoallergenic artificial jewellery built for daily elegance. Pair every piece with bespoke handcrafted velvet pipe cleaner flowers and luxury keepsake gift hampers.
+          </p>
+          <div class="hero-cta-group">
+            <a href="#taam-products" class="btn btn-taam-primary">
+              <span>Explore Collection</span>
+              <i class="bi bi-arrow-right"></i>
+            </a>
+            <a href="#taam-hamper-builder" class="btn btn-taam-outline">
+              <i class="bi bi-gift text-warning me-1"></i> Custom Hamper Studio
+            </a>
+          </div>
+
+          <!-- Highlights Row -->
+          <div class="hero-highlights-row">
+            <div class="hero-highlight-item">
+              <div class="highlight-icon">
+                <i class="bi bi-droplet-half"></i>
+              </div>
+              <div class="highlight-text">
+                <h6>100% Waterproof</h6>
+                <p>Wear in shower & workout</p>
+              </div>
+            </div>
+            <div class="hero-highlight-item">
+              <div class="highlight-icon">
+                <i class="bi bi-gem"></i>
+              </div>
+              <div class="highlight-text">
+                <h6>18K PVD Plating</h6>
+                <p>Non-fading real gold finish</p>
+              </div>
+            </div>
+            <div class="hero-highlight-item">
+              <div class="highlight-icon">
+                <i class="bi bi-flower1"></i>
+              </div>
+              <div class="highlight-text">
+                <h6>Handmade Blooms</h6>
+                <p>Forever velvet flowers</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Hero Image Showcase -->
+        <div class="col-lg-6">
+          <div class="hero-image-showcase-wrapper position-relative">
+            <div class="hero-main-card-frame">
+              <img src="assets/images/hero-banner.jpg" alt="TAAM 18K Gold Jewellery & Blooms" class="hero-main-img img-fluid">
+              <div class="hero-card-glass-overlay">
+                <div class="d-flex justify-content-between align-items-center">
+                  <div>
+                    <span class="badge bg-warning-subtle text-warning-emphasis fw-bold text-uppercase px-2 py-1 mb-1" style="font-size:0.7rem;">New Collection</span>
+                    <h5 class="text-white font-serif mb-0">18K Anti-Tarnish Solitaire & Blooms</h5>
+                  </div>
+                  <a href="#taam-products" class="btn btn-sm btn-taam-primary py-2 px-3">Shop Now</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Floating Badges -->
+            <div class="hero-floating-badge-1">
+              <i class="bi bi-shield-fill-check text-warning fs-4"></i>
+              <div>
+                <h6 class="mb-0 fw-bold" style="font-size:0.82rem;">Anti-Tarnish Certified</h6>
+                <small class="text-muted" style="font-size:0.72rem;">Surgical Titanium Steel</small>
+              </div>
+            </div>
+
+            <div class="hero-floating-badge-2">
+              <i class="bi bi-heart-fill text-danger fs-4"></i>
+              <div>
+                <h6 class="mb-0 fw-bold" style="font-size:0.82rem;">10,000+ Happy Queens</h6>
+                <small class="text-muted" style="font-size:0.72rem;">5.0 ★ Instagram Rating</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 2: TRUST & CRAFTSMANSHIP FEATURE STRIP -->
+  <section class="taam-feature-strip">
+    <div class="container">
+      <div class="row g-4 justify-content-center">
+        <div class="col-lg-3 col-md-6">
+          <div class="feature-box">
+            <div class="feature-icon-wrapper">
+              <i class="bi bi-shield-check"></i>
+            </div>
+            <div>
+              <h6 class="feature-title">Anti-Tarnish Guarantee</h6>
+              <p class="feature-subtitle">PVD real 18K gold coating</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <div class="feature-box">
+            <div class="feature-icon-wrapper">
+              <i class="bi bi-heart-pulse"></i>
+            </div>
+            <div>
+              <h6 class="feature-title">Skin Friendly</h6>
+              <p class="feature-subtitle">Hypoallergenic surgical steel</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <div class="feature-box">
+            <div class="feature-icon-wrapper">
+              <i class="bi bi-flower2"></i>
+            </div>
+            <div>
+              <h6 class="feature-title">Handcrafted Blooms</h6>
+              <p class="feature-subtitle">Eco-friendly plush flowers</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <div class="feature-box">
+            <div class="feature-icon-wrapper">
+              <i class="bi bi-whatsapp"></i>
+            </div>
+            <div>
+              <h6 class="feature-title">Direct WhatsApp Dispatch</h6>
+              <p class="feature-subtitle">Fast shipping across India</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3: CURATED CATEGORIES ("EXPLORE THE TAAM WORLD") -->
+  <section class="taam-categories-section" id="taam-categories">
+    <div class="container">
+      <div class="section-header-luxury">
+        <span class="section-pill-tag">Curated Edits</span>
+        <h2 class="section-title-large font-serif">Explore The TAAM World</h2>
+        <p class="section-desc-sub">From waterproof everyday essentials to handcrafted keepsake blooms that last forever.</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-lg-3 col-md-6 col-sm-6">
+          <div class="category-card-luxury" onclick="filterProductsCategory('necklaces')">
+            <img src="assets/images/product-necklace.jpg" alt="Anti-Tarnish Necklaces" loading="lazy">
+            <div class="category-card-overlay">
+              <h4>Layered Necklaces</h4>
+              <p>Liquid snake chains & emeralds</p>
+              <span class="category-link-arrow">Discover <i class="bi bi-arrow-right"></i></span>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6 col-sm-6">
+          <div class="category-card-luxury" onclick="filterProductsCategory('rings')">
+            <img src="assets/images/product-ring.jpg" alt="Waterproof Rings" loading="lazy">
+            <div class="category-card-overlay">
+              <h4>Statement Rings</h4>
+              <p>Anti-tarnish solitaire bands</p>
+              <span class="category-link-arrow">Discover <i class="bi bi-arrow-right"></i></span>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6 col-sm-6">
+          <div class="category-card-luxury" onclick="filterProductsCategory('hampers')">
+            <img src="assets/images/product-hamper.jpg" alt="Handmade Flower Hampers" loading="lazy">
+            <div class="category-card-overlay">
+              <h4>Bloom Hampers</h4>
+              <p>Handmade pipe cleaner bouquets</p>
+              <span class="category-link-arrow">Discover <i class="bi bi-arrow-right"></i></span>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6 col-sm-6">
+          <div class="category-card-luxury" onclick="filterProductsCategory('bracelets')">
+            <img src="assets/images/product-bracelet.jpg" alt="Tennis Bracelets & Cuffs" loading="lazy">
+            <div class="category-card-overlay">
+              <h4>Bracelets & Cuffs</h4>
+              <p>Zirconia tennis links & sleek cuffs</p>
+              <span class="category-link-arrow">Discover <i class="bi bi-arrow-right"></i></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4: SIGNATURE SPOTLIGHT SHOWCASE -->
+  <section class="taam-spotlight-section py-5" id="taam-spotlight" style="background: linear-gradient(180deg, #FBF9F5 0%, #F5EFEB 100%);">
+    <div class="container py-4">
+      <div class="section-header-luxury">
+        <span class="section-pill-tag">Iconic Craftsmanship</span>
+        <h2 class="section-title-large font-serif">Signature Piece Spotlight</h2>
+        <p class="section-desc-sub">Inspect intricate diamond settings, liquid gold reflections, and custom finishes.</p>
+      </div>
+
+      <div class="studio-showcase-card shadow-lg bg-white rounded-4 overflow-hidden border">
+        <div class="row g-0 align-items-center">
+          
+          <!-- Image Viewport -->
+          <div class="col-lg-6">
+            <div class="spotlight-image-container p-4 text-center bg-light position-relative">
+              <img src="assets/images/product-ring.jpg" alt="Spotlight Piece" id="spotlight-main-img" class="img-fluid rounded-4 shadow-sm" style="max-height: 440px; width: 100%; object-fit: cover; transition: all 0.4s ease;">
+              <span class="position-absolute top-0 start-0 m-4 badge bg-dark text-warning border border-warning px-3 py-2 fs-6">
+                <i class="bi bi-stars me-1"></i> Featured Iconic Design
+              </span>
+            </div>
+          </div>
+
+          <!-- Details & Switcher -->
+          <div class="col-lg-6">
+            <div class="studio-details-sidebar p-4 p-lg-5">
+              <!-- Switchable Product Models -->
+              <span class="material-title-label">Select Spotlight Piece</span>
+              <div class="product-type-switch-group mb-4">
+                <button class="type-switch-btn active" data-type="ring" onclick="switchSpotlightProduct('ring')">
+                  💍 Solitaire Ring
+                </button>
+                <button class="type-switch-btn" data-type="necklace" onclick="switchSpotlightProduct('necklace')">
+                  ✨ Emerald Choker
+                </button>
+                <button class="type-switch-btn" data-type="bracelet" onclick="switchSpotlightProduct('bracelet')">
+                  🌟 Tennis Bracelet
+                </button>
+                <button class="type-switch-btn" data-type="hamper" onclick="switchSpotlightProduct('hamper')">
+                  🌸 Bloom & Pearl
+                </button>
+              </div>
+
+              <h3 class="studio-product-title font-serif mb-2" id="spotlight-title">Aura 18K Anti-Tarnish Solitaire</h3>
+              <div class="studio-product-rating mb-3">
+                <i class="bi bi-star-fill text-warning"></i>
+                <i class="bi bi-star-fill text-warning"></i>
+                <i class="bi bi-star-fill text-warning"></i>
+                <i class="bi bi-star-fill text-warning"></i>
+                <i class="bi bi-star-fill text-warning"></i>
+                <span class="text-muted small ms-2" id="spotlight-reviews">(48 Verified Reviews)</span>
+              </div>
+
+              <div class="studio-product-price mb-3">
+                <span class="fs-2 fw-bold text-dark font-serif" id="spotlight-price">₹1,499</span>
+                <span class="price-cut text-muted text-decoration-line-through ms-2 fs-5" id="spotlight-oldprice">₹2,499</span>
+                <span class="badge bg-warning-subtle text-warning-emphasis fs-6 fw-semibold ms-2">40% OFF</span>
+              </div>
+
+              <p class="studio-product-desc text-muted mb-4" id="spotlight-desc">
+                Engineered with surgical titanium steel and multi-layer 18K gold PVD plating. Resistant to water, sweat, perfume, and oxidation.
+              </p>
+
+              <!-- Material Color Tone Selector -->
+              <div class="material-selector-wrapper mb-4">
+                <span class="material-title-label">Available Metallic Tones:</span>
+                <div class="d-flex gap-2">
+                  <span class="badge bg-warning text-dark border px-3 py-2"><i class="bi bi-circle-fill text-warning-emphasis me-1"></i>18K Yellow Gold</span>
+                  <span class="badge bg-light text-dark border px-3 py-2"><i class="bi bi-circle-fill text-danger-emphasis me-1"></i>Rose Gold</span>
+                  <span class="badge bg-light text-dark border px-3 py-2"><i class="bi bi-circle-fill text-secondary me-1"></i>Platinum Silver</span>
+                </div>
+              </div>
+
+              <!-- Action CTAs -->
+              <div class="d-flex gap-3">
+                <button class="btn btn-taam-primary flex-grow-1 py-3" onclick="addSpotlightToCart()">
+                  <i class="bi bi-bag-plus me-2"></i> Add to Bag
+                </button>
+                <button class="btn btn-taam-outline py-3 px-4" onclick="toggleSpotlightWishlist()" aria-label="Wishlist">
+                  <i class="bi bi-heart"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 5: FILTERABLE PRODUCT CATALOG -->
+  <section class="taam-products-section" id="taam-products">
+    <div class="container">
+      <div class="section-header-luxury">
+        <span class="section-pill-tag">Bespoke Collection</span>
+        <h2 class="section-title-large font-serif">Signature Jewels & Hampers</h2>
+        <p class="section-desc-sub">Every piece is crafted to resist tarnishing and backed by our quality promise.</p>
+      </div>
+
+      <!-- Filter Navigation Pills -->
+      <div class="filter-nav-pills">
+        <button class="filter-pill-btn active" data-filter="all">All Treasures</button>
+        <button class="filter-pill-btn" data-filter="rings">Rings</button>
+        <button class="filter-pill-btn" data-filter="necklaces">Necklaces</button>
+        <button class="filter-pill-btn" data-filter="bracelets">Bracelets</button>
+        <button class="filter-pill-btn" data-filter="earrings">Earrings</button>
+        <button class="filter-pill-btn" data-filter="hampers">Floral Hampers</button>
+      </div>
+
+      <!-- Dynamic Product Grid -->
+      <div class="row g-4" id="taam-products-grid">
+        <!-- Rendered by main.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 6: "BUILD YOUR CUSTOM GIFT HAMPER" 3-STEP STUDIO -->
+  <section class="taam-hamper-builder-section" id="taam-hamper-builder">
+    <div class="container">
+      <div class="section-header-luxury">
+        <span class="section-pill-tag">Personalized Gifting</span>
+        <h2 class="section-title-large font-serif">Build Your Custom Gift Hamper</h2>
+        <p class="section-desc-sub">Craft an unforgettable gift: Select your jewellery piece, choose forever velvet blooms, and personalize with custom packaging & message.</p>
+      </div>
+
+      <div class="hamper-builder-container">
+        <!-- Step Navigation Tabs -->
+        <div class="builder-step-tab-nav">
+          <div class="builder-step-tab active" data-step="1">
+            <span class="step-number">1</span> Choose Jewellery
+          </div>
+          <div class="builder-step-tab" data-step="2">
+            <span class="step-number">2</span> Select Bloom Bouquet
+          </div>
+          <div class="builder-step-tab" data-step="3">
+            <span class="step-number">3</span> Gift Box & Note
+          </div>
+        </div>
+
+        <div class="row g-0">
+          <!-- Step Selection Area -->
+          <div class="col-lg-8">
+            <div class="builder-stage-wrapper">
+              
+              <!-- STEP 1: JEWELLERY -->
+              <div class="builder-step-pane" id="step-pane-1">
+                <h4 class="font-serif">Step 1: Choose Your Anti-Tarnish Jewel</h4>
+                <p class="text-muted small">Select the centerpiece jewel for your hamper:</p>
+                <div class="builder-options-grid">
+                  <div class="builder-choice-card selected" data-type="jewel" data-id="tj-101" data-name="Solitaire Anti-Tarnish Ring" data-price="1499">
+                    <img src="assets/images/product-ring.jpg" alt="Ring" loading="lazy">
+                    <h6>Solitaire Ring</h6>
+                    <p class="choice-price">₹1,499</p>
+                  </div>
+                  <div class="builder-choice-card" data-type="jewel" data-id="tj-102" data-name="Emerald Snake Choker" data-price="1899">
+                    <img src="assets/images/product-necklace.jpg" alt="Necklace" loading="lazy">
+                    <h6>Emerald Choker</h6>
+                    <p class="choice-price">₹1,899</p>
+                  </div>
+                  <div class="builder-choice-card" data-type="jewel" data-id="tj-104" data-name="Luxe Tennis Bracelet" data-price="1699">
+                    <img src="assets/images/product-bracelet.jpg" alt="Bracelet" loading="lazy">
+                    <h6>Tennis Bracelet</h6>
+                    <p class="choice-price">₹1,699</p>
+                  </div>
+                  <div class="builder-choice-card" data-type="jewel" data-id="tj-105" data-name="Pearl Chunky Hoops" data-price="1299">
+                    <img src="assets/images/product-earrings.jpg" alt="Earrings" loading="lazy">
+                    <h6>Pearl Hoops</h6>
+                    <p class="choice-price">₹1,299</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- STEP 2: HANDMADE BLOOM -->
+              <div class="builder-step-pane d-none" id="step-pane-2">
+                <h4 class="font-serif">Step 2: Pick Your Handmade Forever Blooms</h4>
+                <p class="text-muted small">Hand-twisted velvet pipe cleaner bouquets that never wilt:</p>
+                <div class="builder-options-grid">
+                  <div class="builder-choice-card selected" data-type="bloom" data-id="bloom-rose" data-name="Handmade Pastel Rose Bouquet" data-price="599">
+                    <img src="assets/images/product-hamper.jpg" alt="Pastel Roses" loading="lazy">
+                    <h6>Pastel Roses Bouquet</h6>
+                    <p class="choice-price">₹599</p>
+                  </div>
+                  <div class="builder-choice-card" data-type="bloom" data-id="bloom-tulip" data-name="Spring Velvet Tulip Bunch" data-price="699">
+                    <img src="assets/images/hero-banner.jpg" alt="Tulips" loading="lazy">
+                    <h6>Velvet Tulip Bunch</h6>
+                    <p class="choice-price">₹699</p>
+                  </div>
+                  <div class="builder-choice-card" data-type="bloom" data-id="bloom-sunflower" data-name="Cheerful Bloom Sunflower Set" data-price="549">
+                    <img src="assets/images/product-earrings.jpg" alt="Sunflowers" loading="lazy">
+                    <h6>Sunflower & Daisy Set</h6>
+                    <p class="choice-price">₹549</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- STEP 3: LUXURY BOX & NOTE -->
+              <div class="builder-step-pane d-none" id="step-pane-3">
+                <h4 class="font-serif">Step 3: Luxury Box Style & Custom Message</h4>
+                <p class="text-muted small">Choose your packaging and pen your heartfelt note:</p>
+                <div class="builder-options-grid mb-4">
+                  <div class="builder-choice-card selected" data-type="box" data-id="box-ivory" data-name="Signature Alabaster & Gold Box" data-price="399">
+                    <img src="assets/images/logo.jpg" alt="Signature Box" loading="lazy">
+                    <h6>Signature Gold Box</h6>
+                    <p class="choice-price">₹399</p>
+                  </div>
+                  <div class="builder-choice-card" data-type="box" data-id="box-blush" data-name="Petal Blush Magnetic Keepsake" data-price="499">
+                    <img src="assets/images/hero-banner.jpg" alt="Blush Keepsake" loading="lazy">
+                    <h6>Blush Magnetic Box</h6>
+                    <p class="choice-price">₹499</p>
+                  </div>
+                </div>
+
+                <div class="mt-3">
+                  <label for="hamper-custom-note-input" class="form-label fw-bold small text-uppercase">Custom Wax-Sealed Greeting Message</label>
+                  <textarea class="form-control form-control-luxury" id="hamper-custom-note-input" rows="3" placeholder="Write your personalized gift message here (e.g., Happy Birthday Love, To My Gorgeous Bridesmaid...)">Wishing you endless joy and sparkling moments!</textarea>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Hamper Live Summary & Order Generator -->
+          <div class="col-lg-4">
+            <div class="hamper-live-summary-card">
+              <h5 class="font-serif mb-3">Custom Hamper Summary</h5>
+              
+              <div class="summary-item-row">
+                <span>Centerpiece Jewel</span>
+                <span class="fw-bold" id="summary-jewel-price">₹1,499</span>
+              </div>
+              <small class="text-muted mb-2 d-block" id="summary-jewel-name">Solitaire Anti-Tarnish Ring</small>
+
+              <div class="summary-item-row">
+                <span>Handcrafted Bloom</span>
+                <span class="fw-bold" id="summary-bloom-price">₹599</span>
+              </div>
+              <small class="text-muted mb-2 d-block" id="summary-bloom-name">Handmade Pastel Rose Bouquet</small>
+
+              <div class="summary-item-row">
+                <span>Packaging & Card</span>
+                <span class="fw-bold" id="summary-box-price">₹399</span>
+              </div>
+              <small class="text-muted mb-2 d-block" id="summary-box-name">Signature Alabaster & Gold Box</small>
+
+              <div class="p-2 bg-white rounded border mt-3">
+                <span class="d-block text-muted text-uppercase" style="font-size: 0.68rem; font-weight: 700;">Personal Note Preview:</span>
+                <p class="mb-0 small italic" id="summary-custom-note" style="font-style: italic;">"Wishing you endless joy and sparkling moments!"</p>
+              </div>
+
+              <div class="summary-total-row">
+                <span class="fs-5 fw-bold font-serif">Hamper Total:</span>
+                <span class="fs-4 fw-bold text-dark font-serif" id="summary-total-price">₹2,497</span>
+              </div>
+
+              <button class="btn btn-taam-primary w-100 mt-4" onclick="addCustomHamperToCart()">
+                <i class="bi bi-gift me-2"></i> Add Hamper to Bag
+              </button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 7: ANTI-TARNISH DURABILITY COMPARISON SLIDER -->
+  <section class="taam-durability-section" id="taam-durability">
+    <div class="container">
+      <div class="section-header-luxury text-center">
+        <span class="section-pill-tag text-warning">Durability Benchmark</span>
+        <h2 class="section-title-large font-serif text-white">Ordinary Jewellery vs. TAAM 18K Anti-Tarnish</h2>
+        <p class="section-desc-sub text-light opacity-75">Slide across to see how TAAM titanium PVD gold plating outlasts standard artificial jewellery exposed to water and moisture.</p>
+      </div>
+
+      <div class="durability-comparison-container mt-4">
+        <!-- Before: Regular alloy fading -->
+        <div class="comparison-image-before"></div>
+        <span class="comparison-label label-before"><i class="bi bi-x-circle me-1 text-danger"></i> Regular Jewellery (Fades & Tarnishes)</span>
+
+        <!-- After: TAAM 18K PVD Anti-Tarnish -->
+        <div class="comparison-image-after"></div>
+        <span class="comparison-label label-after"><i class="bi bi-check-circle me-1 text-dark"></i> TAAM 18K Gold (100% Anti-Tarnish)</span>
+
+        <!-- Interactive Drag Handle -->
+        <div class="comparison-slider-handle">
+          <div class="slider-handle-knob">
+            <i class="bi bi-chevron-left"></i><i class="bi bi-chevron-right"></i>
+          </div>
+        </div>
+      </div>
+
+      <!-- Feature Badges Under Comparison -->
+      <div class="row g-4 mt-5 justify-content-center text-center">
+        <div class="col-md-4">
+          <div class="p-3 border border-secondary border-opacity-25 rounded-3 bg-dark bg-opacity-50">
+            <i class="bi bi-water text-warning fs-3 mb-2 d-block"></i>
+            <h6 class="text-white">Water & Sweat Proof</h6>
+            <p class="small text-light opacity-75 mb-0">Shower, swim, and workout without fear of tarnishing.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="p-3 border border-secondary border-opacity-25 rounded-3 bg-dark bg-opacity-50">
+            <i class="bi bi-gem text-warning fs-3 mb-2 d-block"></i>
+            <h6 class="text-white">Real 18K PVD Vacuum Plated</h6>
+            <p class="small text-light opacity-75 mb-0">10x more resilient than standard electroplated alloys.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="p-3 border border-secondary border-opacity-25 rounded-3 bg-dark bg-opacity-50">
+            <i class="bi bi-emoji-smile text-warning fs-3 mb-2 d-block"></i>
+            <h6 class="text-white">Zero Green Skin Guarantee</h6>
+            <p class="small text-light opacity-75 mb-0">100% nickel-free, lead-free surgical titanium core.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SECTION 8: INSTAGRAM GRID & SOCIAL PROOF -->
+  <section class="taam-social-section" id="taam-reviews">
+    <div class="container">
+      <div class="section-header-luxury">
+        <span class="section-pill-tag">Social Community</span>
+        <h2 class="section-title-large font-serif">Loved by 10,000+ Queens</h2>
+        <p class="section-desc-sub">Follow our journey on Instagram @taam_jewellery.gifts for daily unboxings, new drops, and styling tips.</p>
+      </div>
+
+      <!-- Instagram Grid -->
+      <div class="row g-3 mb-5">
+        <div class="col-lg-3 col-6">
+          <a href="https://www.instagram.com/taam_jewellery.gifts" target="_blank" rel="noopener" class="insta-post-card d-block">
+            <img src="assets/images/hero-banner.jpg" alt="Instagram Post 1" loading="lazy">
+            <div class="insta-post-overlay">
+              <i class="bi bi-instagram"></i>
+              <span class="small fw-bold">Watch Reel</span>
+            </div>
+          </a>
+        </div>
+        <div class="col-lg-3 col-6">
+          <a href="https://www.instagram.com/taam_jewellery.gifts" target="_blank" rel="noopener" class="insta-post-card d-block">
+            <img src="assets/images/product-hamper.jpg" alt="Instagram Post 2" loading="lazy">
+            <div class="insta-post-overlay">
+              <i class="bi bi-instagram"></i>
+              <span class="small fw-bold">Watch Reel</span>
+            </div>
+          </a>
+        </div>
+        <div class="col-lg-3 col-6">
+          <a href="https://www.instagram.com/taam_jewellery.gifts" target="_blank" rel="noopener" class="insta-post-card d-block">
+            <img src="assets/images/product-ring.jpg" alt="Instagram Post 3" loading="lazy">
+            <div class="insta-post-overlay">
+              <i class="bi bi-instagram"></i>
+              <span class="small fw-bold">Watch Reel</span>
+            </div>
+          </a>
+        </div>
+        <div class="col-lg-3 col-6">
+          <a href="https://www.instagram.com/taam_jewellery.gifts" target="_blank" rel="noopener" class="insta-post-card d-block">
+            <img src="assets/images/product-necklace.jpg" alt="Instagram Post 4" loading="lazy">
+            <div class="insta-post-overlay">
+              <i class="bi bi-instagram"></i>
+              <span class="small fw-bold">Watch Reel</span>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <!-- Customer Reviews Cards -->
+      <div class="row g-4 taam-testimonials-section">
+        <div class="col-lg-4 col-md-6">
+          <div class="testimonial-card-luxury">
+            <div class="testimonial-rating">
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+            </div>
+            <p class="testimonial-quote">
+              "The pipe cleaner flower bouquet is breathtaking! It looks so plush and cute. And the anti-tarnish ring hasn't lost its shine even after swimming in Goa. Best gift hamper ever!"
+            </p>
+            <div class="testimonial-author-meta">
+              <div class="author-avatar">P</div>
+              <div>
+                <h6 class="mb-0 fw-bold">Pooja Sharma</h6>
+                <small class="text-muted"><i class="bi bi-check-circle-fill text-success me-1"></i>Verified Buyer • Mumbai</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+          <div class="testimonial-card-luxury">
+            <div class="testimonial-rating">
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+            </div>
+            <p class="testimonial-quote">
+              "Ordered the emerald snake chain choker for my sister's birthday with a custom note. The packaging was top-tier luxury, feels like real gold! Direct WhatsApp ordering was super smooth."
+            </p>
+            <div class="testimonial-author-meta">
+              <div class="author-avatar">A</div>
+              <div>
+                <h6 class="mb-0 fw-bold">Ananya Deshmukh</h6>
+                <small class="text-muted"><i class="bi bi-check-circle-fill text-success me-1"></i>Verified Buyer • Pune</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+          <div class="testimonial-card-luxury">
+            <div class="testimonial-rating">
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+            </div>
+            <p class="testimonial-quote">
+              "I have extremely sensitive skin and usually get rashes from artificial jewellery. TAAM's hypoallergenic jewellery is an absolute blessing. Zero irritation and premium aesthetics!"
+            </p>
+            <div class="testimonial-author-meta">
+              <div class="author-avatar">S</div>
+              <div>
+                <h6 class="mb-0 fw-bold">Simran Kaur</h6>
+                <small class="text-muted"><i class="bi bi-check-circle-fill text-success me-1"></i>Verified Buyer • Delhi</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SECTION 9: FREQUENTLY ASKED QUESTIONS -->
+  <section class="py-5 bg-white border-top">
+    <div class="container py-4">
+      <div class="section-header-luxury">
+        <span class="section-pill-tag">Everything You Need To Know</span>
+        <h2 class="section-title-large font-serif">Frequently Asked Questions</h2>
+      </div>
+
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="accordion accordion-flush" id="taamFaqAccordion">
+            
+            <div class="accordion-item border-bottom mb-2">
+              <h2 class="accordion-header" id="faq-heading-1">
+                <button class="accordion-button collapsed fw-bold font-serif" type="button" data-bs-toggle="collapse" data-bs-target="#faq-collapse-1" aria-expanded="false" aria-controls="faq-collapse-1">
+                  What makes TAAM jewellery Anti-Tarnish and Waterproof?
+                </button>
+              </h2>
+              <div id="faq-collapse-1" class="accordion-collapse collapse" aria-labelledby="faq-heading-1" data-bs-parent="#taamFaqAccordion">
+                <div class="accordion-body text-muted">
+                  We utilize surgical-grade 316L titanium stainless steel coated with multi-layer 18K Real Gold using Physical Vapor Deposition (PVD). This creates an unbreakable molecular bond that won't fade, peel, or turn green when exposed to water, sweat, or perfumes.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item border-bottom mb-2">
+              <h2 class="accordion-header" id="faq-heading-2">
+                <button class="accordion-button collapsed fw-bold font-serif" type="button" data-bs-toggle="collapse" data-bs-target="#faq-collapse-2" aria-expanded="false" aria-controls="faq-collapse-2">
+                  What are the handmade blooms made of?
+                </button>
+              </h2>
+              <div id="faq-collapse-2" class="accordion-collapse collapse" aria-labelledby="faq-heading-2" data-bs-parent="#taamFaqAccordion">
+                <div class="accordion-body text-muted">
+                  Our floral bouquets are intricately hand-twisted using premium plush velvet chenille pipe cleaners. Unlike fresh flowers that wilt in 2 days, TAAM blooms stay vibrant and plush forever as a timeless keepsake.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item border-bottom mb-2">
+              <h2 class="accordion-header" id="faq-heading-3">
+                <button class="accordion-button collapsed fw-bold font-serif" type="button" data-bs-toggle="collapse" data-bs-target="#faq-collapse-3" aria-expanded="false" aria-controls="faq-collapse-3">
+                  How does direct WhatsApp ordering work?
+                </button>
+              </h2>
+              <div id="faq-collapse-3" class="accordion-collapse collapse" aria-labelledby="faq-heading-3" data-bs-parent="#taamFaqAccordion">
+                <div class="accordion-body text-muted">
+                  You can simply add items or build a custom hamper, click "Order via WhatsApp", and our system will generate a pre-formatted message with your items and custom note. You can directly chat with Tamanna & our team, verify packing photos before shipping, and make payment via UPI / Cards / COD.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item border-bottom mb-2">
+              <h2 class="accordion-header" id="faq-heading-4">
+                <button class="accordion-button collapsed fw-bold font-serif" type="button" data-bs-toggle="collapse" data-bs-target="#faq-collapse-4" aria-expanded="false" aria-controls="faq-collapse-4">
+                  How long does shipping take across India?
+                </button>
+              </h2>
+              <div id="faq-collapse-4" class="accordion-collapse collapse" aria-labelledby="faq-heading-4" data-bs-parent="#taamFaqAccordion">
+                <div class="accordion-body text-muted">
+                  Orders are dispatched within 24–48 hours from our studio. Delivery takes 3–5 business days for metro cities (Mumbai, Delhi, Bangalore, Pune) and 5–7 days for other regions with live tracking provided.
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <!-- LUXURY FOOTER -->
+  <footer class="taam-footer">
+    <div class="container">
+      <div class="row g-4 mb-5">
+        
+        <div class="col-lg-4">
+          <div class="d-flex align-items-center gap-3 mb-3">
+            <img src="assets/images/logo.jpg" alt="TAAM Logo" style="width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--taam-gold-primary);">
+            <div>
+              <h4 class="text-white font-serif mb-0">TAAM</h4>
+              <small class="text-warning text-uppercase" style="letter-spacing: 0.15em; font-size: 0.65rem;">Jewellery & Gifts</small>
+            </div>
+          </div>
+          <p class="small text-light opacity-75">
+            Where Timeless Jewellery Meets Handmade Blooms. Crafted with passion by Tamanna Gaikwad to bring luxury, non-tarnish elegance and forever gifting to everyday life.
+          </p>
+          <div class="footer-social-icons">
+            <a href="https://www.instagram.com/taam_jewellery.gifts" target="_blank" rel="noopener" class="footer-social-btn" aria-label="Instagram">
+              <i class="bi bi-instagram"></i>
+            </a>
+            <a href="https://wa.me/919876543210" target="_blank" rel="noopener" class="footer-social-btn" aria-label="WhatsApp">
+              <i class="bi bi-whatsapp"></i>
+            </a>
+            <a href="#" class="footer-social-btn" aria-label="Pinterest">
+              <i class="bi bi-pinterest"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-6">
+          <h5>Collections</h5>
+          <ul class="footer-link-list">
+            <li><a href="#taam-products">Anti-Tarnish Rings</a></li>
+            <li><a href="#taam-products">Snake & Choker Chains</a></li>
+            <li><a href="#taam-products">Tennis Bracelets</a></li>
+            <li><a href="#taam-products">Pearl Hoops</a></li>
+            <li><a href="#taam-hamper-builder">Handmade Blooms</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-6">
+          <h5>Customer Care</h5>
+          <ul class="footer-link-list">
+            <li><a href="#taam-durability">Anti-Tarnish Care</a></li>
+            <li><a href="#taam-faqAccordion">Shipping & Delivery</a></li>
+            <li><a href="#taam-faqAccordion">Returns & Exchange</a></li>
+            <li><a href="https://wa.me/919876543210" target="_blank" rel="noopener">WhatsApp Support</a></li>
+            <li><a href="#taam-hamper-builder">B2B & Bulk Gifting</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-4">
+          <h5>Join the TAAM VIP Club</h5>
+          <p class="small text-light opacity-75">Receive secret drops, 15% off your first gift hamper, and private styling sessions.</p>
+          <form class="d-flex gap-2" onsubmit="event.preventDefault(); showToast('Subscribed to TAAM VIP Club! ✨'); this.reset();">
+            <label for="newsletter-email" class="visually-hidden">Email Address</label>
+            <input type="email" id="newsletter-email" class="form-control form-control-luxury" placeholder="Enter your email..." required style="background: rgba(255,255,255,0.1); color: #fff; border-color: rgba(197, 160, 89, 0.4);">
+            <button type="submit" class="btn btn-taam-primary px-3">Join</button>
+          </form>
+        </div>
+
+      </div>
+
+      <div class="pt-4 border-top border-secondary border-opacity-25 d-flex flex-wrap justify-content-between align-items-center small text-light opacity-50">
+        <p class="mb-0">© 2026 TAAM Jewellery & Gifts. All Rights Reserved. Crafted with 18K Elegance.</p>
+        <p class="mb-0">Instagram: <a href="https://www.instagram.com/taam_jewellery.gifts" class="text-warning text-decoration-underline" target="_blank" rel="noopener">@taam_jewellery.gifts</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP BUTTON -->
+  <a href="https://wa.me/919876543210?text=Hi%20TAAM%20Jewellery,%20I'm%20interested%20in%20your%20Anti-Tarnish%20collection%20and%20Gift%20Hampers!" target="_blank" rel="noopener" class="taam-whatsapp-float" aria-label="Direct WhatsApp Chat">
+    <div class="whatsapp-float-pulse"></div>
+    <i class="bi bi-whatsapp"></i>
+  </a>
+
+  <!-- SHOPPING CART OFFCANVAS DRAWER -->
+  <div class="offcanvas offcanvas-end taam-cart-offcanvas" tabindex="-1" id="taamCartDrawer" aria-labelledby="taamCartDrawerLabel">
+    <div class="cart-header-luxury">
+      <h5 class="font-serif" id="taamCartDrawerLabel"><i class="bi bi-bag me-2 text-warning"></i>Your Shopping Bag</h5>
+      <button type="button" class="btn-close text-reset shadow-none" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    
+    <div class="cart-body-items" id="cart-items-wrapper">
+      <!-- Items dynamically injected by main.js -->
+    </div>
+
+    <div class="cart-footer-luxury">
+      <div class="cart-shipping-notice">
+        <i class="bi bi-truck"></i> <span>Free express delivery & floral gift tag on all orders!</span>
+      </div>
+      <div class="cart-subtotal-row">
+        <span>Subtotal:</span>
+        <span id="cart-subtotal-val">₹0</span>
+      </div>
+      <button class="btn btn-taam-primary w-100 py-3" onclick="openWhatsAppCheckout()">
+        <i class="bi bi-whatsapp me-2"></i> Order via WhatsApp Direct
+      </button>
+    </div>
+  </div>
+
+  <!-- QUICK VIEW PRODUCT MODAL -->
+  <div class="modal fade modal-luxury" id="taamQuickViewModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title font-serif" id="qv-title">Product Details</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4">
+          <div class="row g-4 align-items-center">
+            <div class="col-md-6">
+              <img src="assets/images/product-ring.jpg" alt="Product Preview" id="qv-image" class="img-fluid rounded-3 border">
+            </div>
+            <div class="col-md-6">
+              <div class="d-flex align-items-center gap-2 mb-2">
+                <span class="badge bg-dark text-warning border border-warning">18K Anti-Tarnish</span>
+                <span class="text-success small fw-bold"><i class="bi bi-check-circle me-1"></i>In Stock</span>
+              </div>
+              <div class="mb-3">
+                <span class="fs-3 fw-bold text-dark font-serif" id="qv-price">₹1,499</span>
+                <span class="text-muted text-decoration-line-through ms-2" id="qv-oldprice">₹2,499</span>
+              </div>
+              <p class="text-muted small" id="qv-desc">
+                High quality anti-tarnish jewellery made with titanium steel.
+              </p>
+              <div class="p-3 bg-light rounded-3 mb-3 border">
+                <small class="d-block text-dark fw-bold mb-1"><i class="bi bi-shield-lock text-warning me-1"></i>TAAM Quality Assurance:</small>
+                <small class="text-muted d-block">• 100% Sweat & Waterproof</small>
+                <small class="text-muted d-block">• Hypoallergenic (No rash/itching)</small>
+                <small class="text-muted d-block">• Eco-friendly handmade keepsake packaging</small>
+              </div>
+              <button class="btn btn-taam-primary w-100" id="qv-add-btn">
+                <i class="bi bi-bag-plus me-2"></i> Add To Bag
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- WHATSAPP CHECKOUT MODAL -->
+  <div class="modal fade modal-luxury" id="taamCheckoutModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title font-serif"><i class="bi bi-whatsapp text-success me-2"></i>Direct WhatsApp Dispatch</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4">
+          <p class="small text-muted mb-3">Provide your delivery details below. We'll generate your personalized WhatsApp order message for instant confirmation!</p>
+          <form onsubmit="sendWhatsAppOrder(event)">
+            <div class="mb-3">
+              <label for="cust-name" class="form-label small fw-bold">Full Name</label>
+              <input type="text" class="form-control form-control-luxury" id="cust-name" placeholder="e.g. Priya Sharma" required>
+            </div>
+            <div class="mb-3">
+              <label for="cust-phone" class="form-label small fw-bold">Phone / WhatsApp Number</label>
+              <input type="tel" class="form-control form-control-luxury" id="cust-phone" placeholder="e.g. +91 98765 43210" required>
+            </div>
+            <div class="mb-3">
+              <label for="cust-address" class="form-label small fw-bold">Delivery Address & Pincode</label>
+              <textarea class="form-control form-control-luxury" id="cust-address" rows="2" placeholder="Full shipping address with landmark and city" required></textarea>
+            </div>
+            <div class="mb-3">
+              <label for="cust-notes" class="form-label small fw-bold">Custom Gift Note / Instructions</label>
+              <input type="text" class="form-control form-control-luxury" id="cust-notes" placeholder="e.g. Please wrap in gift ribbon">
+            </div>
+            <button type="submit" class="btn btn-taam-primary w-100 py-3">
+              <i class="bi bi-send-check me-2"></i> Submit & Open WhatsApp
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SEARCH OVERLAY MODAL -->
+  <div class="modal fade taam-search-modal" id="taamSearchModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content p-4">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+          <h5 class="font-serif mb-0">Search TAAM Jewellery & Blooms</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <label for="taam-main-search-input" class="visually-hidden">Search Products</label>
+        <input type="text" id="taam-main-search-input" class="search-input-large form-control mb-3" placeholder="Search rings, necklaces, hampers...">
+        <div id="search-results-list" class="mt-2" style="max-height: 350px; overflow-y: auto;">
+          <p class="text-muted text-center py-4">Type above to instantly filter pieces & gifts...</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SCRIPTS: Bootstrap, GSAP & Main Storefront App Logic (Plain, fast, no heavy 3D canvas) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  <!-- Custom App Scripts -->
+  <script src="assets/js/gsap-animations.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

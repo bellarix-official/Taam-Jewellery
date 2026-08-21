@@ -1,0 +1,1645 @@
+/* ==========================================================================
+   TAAM JEWELLERY & GIFTS - LUXURY DESIGN SYSTEM & STYLES
+   Color Palette Extracted from TAAM Brand Logo & Identity
+   ========================================================================== */
+
+:root {
+  /* Brand Primary Colors */
+  --taam-cream-bg: #FBF9F5;
+  --taam-cream-card: #FFFFFF;
+  --taam-cream-soft: #F5EFEB;
+  --taam-cream-border: #E8DFD5;
+  
+  /* Brand Metallic Gold Accents */
+  --taam-gold-primary: #C5A059;
+  --taam-gold-light: #DFBF7A;
+  --taam-gold-dark: #9A7B38;
+  --taam-gold-shimmer: #F3E5AB;
+  --taam-gold-gradient: linear-gradient(135deg, #DFBF7A 0%, #C5A059 50%, #9A7B38 100%);
+  --taam-gold-glow: 0 8px 32px rgba(197, 160, 89, 0.25);
+  
+  /* Brand Obsidian Charcoal / Typography */
+  --taam-espresso-dark: #181513;
+  --taam-espresso-rich: #26221F;
+  --taam-espresso-muted: #5C554F;
+  --taam-espresso-light: #8E847C;
+  
+  /* Handmade Bloom Petal Rose Accent */
+  --taam-rose-blush: #E8B4B8;
+  --taam-rose-soft: #FDF4F5;
+  --taam-rose-dark: #A8535F;
+  --taam-rose-gradient: linear-gradient(135deg, #FBE8EA 0%, #E8B4B8 100%);
+  
+  /* Emerald Gemstone Accent */
+  --taam-emerald: #1B4D3E;
+  --taam-emerald-light: #2D6A4F;
+
+  /* Typography */
+  --font-serif: 'Cinzel', 'Playfair Display', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  
+  /* Radii & Shadows */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+  --radius-full: 9999px;
+  --shadow-subtle: 0 4px 20px rgba(24, 21, 19, 0.05);
+  --shadow-card: 0 12px 36px rgba(24, 21, 19, 0.08);
+  --shadow-hover: 0 20px 48px rgba(197, 160, 89, 0.2);
+  --shadow-deep: 0 24px 60px rgba(24, 21, 19, 0.16);
+  
+  /* Transitions */
+  --transition-smooth: all 0.35s cubic-bezier(0.25, 1, 0.5, 1);
+  --transition-fast: all 0.2s ease-in-out;
+}
+
+/* Reset & Global */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--taam-cream-bg);
+  color: var(--taam-espresso-rich);
+  line-height: 1.65;
+  overflow-x: hidden;
+  position: relative;
+}
+
+/* Luxury Headings */
+h1, h2, h3, h4, h5, h6,
+.font-serif,
+.taam-brand-title {
+  font-family: var(--font-serif);
+  color: var(--taam-espresso-dark);
+  letter-spacing: 0.04em;
+  font-weight: 600;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: var(--transition-fast);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--taam-cream-soft);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--taam-gold-primary);
+  border-radius: var(--radius-full);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--taam-gold-dark);
+}
+
+/* Luxury Grain & Texture Overlay */
+.taam-luxury-noise {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 9999;
+  opacity: 0.025;
+  background-image: radial-gradient(rgba(0, 0, 0, 0.5) 1px, transparent 0);
+  background-size: 8px 8px;
+}
+
+/* ==========================================================================
+   TOP ANNOUNCEMENT BAR & NAVIGATION
+   ========================================================================== */
+
+.taam-announcement-bar {
+  background: var(--taam-espresso-dark);
+  color: var(--taam-gold-shimmer);
+  font-size: 0.78rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 8px 0;
+  position: relative;
+  z-index: 1040;
+  border-bottom: 1px solid rgba(197, 160, 89, 0.2);
+}
+
+.taam-announcement-bar .badge-gold-sparkle {
+  background: var(--taam-gold-gradient);
+  color: var(--taam-espresso-dark);
+  font-size: 0.68rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: var(--radius-full);
+  margin-right: 6px;
+}
+
+/* Main Luxury Navbar */
+.taam-navbar {
+  background: rgba(251, 249, 245, 0.92);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--taam-cream-border);
+  padding: 14px 0;
+  position: sticky;
+  top: 0;
+  z-index: 1030;
+  transition: var(--transition-smooth);
+}
+
+.taam-navbar.scrolled {
+  padding: 10px 0;
+  background: rgba(251, 249, 245, 0.98);
+  box-shadow: var(--shadow-subtle);
+}
+
+.navbar-brand-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand-logo-img {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1.5px solid var(--taam-gold-primary);
+  box-shadow: 0 0 12px rgba(197, 160, 89, 0.3);
+  transition: var(--transition-smooth);
+}
+
+.brand-logo-img:hover {
+  transform: rotate(10deg) scale(1.05);
+}
+
+.brand-name-title {
+  font-size: 1.35rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  margin-bottom: 0;
+  color: var(--taam-espresso-dark);
+}
+
+.brand-tagline-sub {
+  font-size: 0.65rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--taam-gold-dark);
+  font-weight: 600;
+}
+
+.nav-link.taam-nav-link {
+  font-family: var(--font-sans);
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--taam-espresso-rich);
+  padding: 8px 14px;
+  position: relative;
+  letter-spacing: 0.03em;
+  transition: var(--transition-fast);
+}
+
+.nav-link.taam-nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: 2px;
+  left: 50%;
+  width: 0;
+  height: 2px;
+  background: var(--taam-gold-primary);
+  transition: var(--transition-smooth);
+  transform: translateX(-50%);
+  border-radius: 2px;
+}
+
+.nav-link.taam-nav-link:hover::after,
+.nav-link.taam-nav-link.active::after {
+  width: 60%;
+}
+
+.nav-link.taam-nav-link:hover {
+  color: var(--taam-gold-dark);
+}
+
+/* Nav Action Icons */
+.nav-action-btn {
+  background: transparent;
+  border: 1px solid var(--taam-cream-border);
+  color: var(--taam-espresso-rich);
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  font-size: 1.1rem;
+  transition: var(--transition-fast);
+  cursor: pointer;
+}
+
+.nav-action-btn:hover {
+  background: var(--taam-cream-soft);
+  border-color: var(--taam-gold-primary);
+  color: var(--taam-gold-dark);
+  transform: translateY(-2px);
+}
+
+.action-count-badge {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  background: var(--taam-espresso-dark);
+  color: var(--taam-gold-shimmer);
+  font-size: 0.65rem;
+  font-weight: 700;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--taam-gold-primary);
+}
+
+/* ==========================================================================
+   HERO SECTION (3D CANVAS + LUXURY CALLOUTS)
+   ========================================================================== */
+
+.taam-hero-section {
+  position: relative;
+  min-height: calc(100vh - 105px);
+  display: flex;
+  align-items: center;
+  background: radial-gradient(circle at 75% 35%, rgba(243, 229, 171, 0.35) 0%, rgba(251, 249, 245, 0.95) 60%), #FBF9F5;
+  overflow: hidden;
+  padding: 60px 0;
+}
+
+.hero-content-col {
+  z-index: 2;
+  position: relative;
+}
+
+.hero-pill-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 16px;
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid var(--taam-gold-primary);
+  border-radius: var(--radius-full);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--taam-gold-dark);
+  margin-bottom: 20px;
+  box-shadow: 0 4px 14px rgba(197, 160, 89, 0.15);
+}
+
+.hero-title-main {
+  font-size: clamp(2.4rem, 5vw, 4.2rem);
+  line-height: 1.15;
+  margin-bottom: 24px;
+  font-weight: 700;
+}
+
+.hero-title-main span.gold-highlight {
+  background: var(--taam-gold-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+}
+
+.hero-desc {
+  font-size: 1.1rem;
+  color: var(--taam-espresso-muted);
+  max-width: 520px;
+  margin-bottom: 32px;
+  line-height: 1.7;
+}
+
+.hero-cta-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+/* Luxury Button System */
+.btn-taam-primary {
+  background: var(--taam-espresso-dark);
+  color: var(--taam-gold-shimmer);
+  border: 1px solid var(--taam-gold-primary);
+  padding: 14px 32px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  border-radius: var(--radius-full);
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  box-shadow: var(--shadow-card);
+  transition: var(--transition-smooth);
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.btn-taam-primary::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: var(--taam-gold-gradient);
+  z-index: -1;
+  opacity: 0;
+  transition: var(--transition-smooth);
+}
+
+.btn-taam-primary:hover {
+  color: var(--taam-espresso-dark);
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-hover);
+}
+
+.btn-taam-primary:hover::before {
+  opacity: 1;
+}
+
+.btn-taam-outline {
+  background: rgba(255, 255, 255, 0.7);
+  color: var(--taam-espresso-dark);
+  border: 1.5px solid var(--taam-cream-border);
+  padding: 14px 28px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  border-radius: var(--radius-full);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  backdrop-filter: blur(8px);
+  transition: var(--transition-smooth);
+}
+
+.btn-taam-outline:hover {
+  background: #FFFFFF;
+  border-color: var(--taam-gold-primary);
+  color: var(--taam-gold-dark);
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-subtle);
+}
+
+/* Hero Key Highlights */
+.hero-highlights-row {
+  display: flex;
+  gap: 24px;
+  padding-top: 24px;
+  border-top: 1px solid var(--taam-cream-border);
+}
+
+.hero-highlight-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.highlight-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--taam-cream-soft);
+  border: 1px solid var(--taam-gold-light);
+  color: var(--taam-gold-dark);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+}
+
+.highlight-text h6 {
+  font-size: 0.85rem;
+  font-weight: 700;
+  margin-bottom: 2px;
+}
+
+.highlight-text p {
+  font-size: 0.75rem;
+  color: var(--taam-espresso-muted);
+  margin-bottom: 0;
+}
+
+/* Clean Luxury Hero Image Showcase */
+.hero-image-showcase-wrapper {
+  position: relative;
+  width: 100%;
+  padding: 10px;
+}
+
+.hero-main-card-frame {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-deep);
+  border: 1.5px solid var(--taam-cream-border);
+  background: #FFFFFF;
+}
+
+.hero-main-img {
+  width: 100%;
+  height: 480px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.8s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.hero-main-card-frame:hover .hero-main-img {
+  transform: scale(1.04);
+}
+
+.hero-card-glass-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(180deg, transparent 0%, rgba(24, 21, 19, 0.88) 100%);
+  padding: 30px 24px 20px 24px;
+}
+
+.hero-floating-badge-1 {
+  position: absolute;
+  top: 30px;
+  left: -15px;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--taam-gold-primary);
+  padding: 12px 18px;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  z-index: 5;
+  animation: floatSubtle 4s ease-in-out infinite;
+}
+
+.hero-floating-badge-2 {
+  position: absolute;
+  bottom: 40px;
+  right: -15px;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--taam-gold-primary);
+  padding: 12px 18px;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  z-index: 5;
+  animation: floatSubtle 4s ease-in-out infinite 2s;
+}
+
+@keyframes floatSubtle {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+}
+
+/* ==========================================================================
+   FEATURE STRIP (TRUST & QUALITY BADGES)
+   ========================================================================== */
+
+.taam-feature-strip {
+  background: #FFFFFF;
+  border-top: 1px solid var(--taam-cream-border);
+  border-bottom: 1px solid var(--taam-cream-border);
+  padding: 30px 0;
+  box-shadow: var(--shadow-subtle);
+}
+
+.feature-box {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 10px 15px;
+}
+
+.feature-icon-wrapper {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: var(--taam-cream-soft);
+  border: 1px solid var(--taam-gold-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--taam-gold-dark);
+  font-size: 1.4rem;
+  flex-shrink: 0;
+  transition: var(--transition-smooth);
+}
+
+.feature-box:hover .feature-icon-wrapper {
+  background: var(--taam-gold-gradient);
+  color: var(--taam-espresso-dark);
+  transform: rotate(10deg);
+}
+
+.feature-title {
+  font-size: 0.95rem;
+  font-weight: 700;
+  margin-bottom: 2px;
+}
+
+.feature-subtitle {
+  font-size: 0.8rem;
+  color: var(--taam-espresso-muted);
+  margin-bottom: 0;
+}
+
+/* ==========================================================================
+   INTERACTIVE 3D PRODUCT STUDIO (THREE.JS VIEWER & MATERIAL SELECTOR)
+   ========================================================================== */
+
+.taam-3d-studio-section {
+  padding: 100px 0;
+  background: linear-gradient(180deg, #FBF9F5 0%, #F5EFEB 100%);
+  position: relative;
+}
+
+.section-header-luxury {
+  text-align: center;
+  max-width: 680px;
+  margin: 0 auto 50px auto;
+}
+
+.section-pill-tag {
+  display: inline-block;
+  font-size: 0.75rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--taam-gold-dark);
+  font-weight: 700;
+  margin-bottom: 12px;
+  position: relative;
+}
+
+.section-pill-tag::before,
+.section-pill-tag::after {
+  content: '—';
+  margin: 0 8px;
+  color: var(--taam-gold-light);
+}
+
+.section-title-large {
+  font-size: clamp(2rem, 3.8vw, 3rem);
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.section-desc-sub {
+  font-size: 1rem;
+  color: var(--taam-espresso-muted);
+  line-height: 1.7;
+}
+
+.studio-showcase-card {
+  background: #FFFFFF;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--taam-cream-border);
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+}
+
+.studio-canvas-container {
+  position: relative;
+  width: 100%;
+  height: 520px;
+  background: radial-gradient(circle at center, #FFFFFF 0%, #F5EFEB 100%);
+}
+
+#studio-3d-canvas {
+  width: 100% !important;
+  height: 100% !important;
+  display: block;
+}
+
+.studio-canvas-controls-overlay {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  display: flex;
+  gap: 10px;
+  z-index: 10;
+}
+
+.studio-btn-ctrl {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(8px);
+  border: 1px solid var(--taam-cream-border);
+  padding: 8px 16px;
+  border-radius: var(--radius-full);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--taam-espresso-dark);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: var(--transition-fast);
+  cursor: pointer;
+}
+
+.studio-btn-ctrl:hover,
+.studio-btn-ctrl.active {
+  background: var(--taam-espresso-dark);
+  color: var(--taam-gold-shimmer);
+  border-color: var(--taam-gold-primary);
+}
+
+.studio-instructions-hint {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(24, 21, 19, 0.75);
+  color: #FFFFFF;
+  font-size: 0.78rem;
+  padding: 6px 18px;
+  border-radius: var(--radius-full);
+  backdrop-filter: blur(8px);
+  pointer-events: none;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+}
+
+.studio-details-sidebar {
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 100%;
+  background: #FFFFFF;
+}
+
+.product-type-switch-group {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.type-switch-btn {
+  background: var(--taam-cream-soft);
+  border: 1px solid var(--taam-cream-border);
+  padding: 6px 14px;
+  border-radius: var(--radius-sm);
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--taam-espresso-rich);
+  transition: var(--transition-fast);
+  cursor: pointer;
+}
+
+.type-switch-btn:hover,
+.type-switch-btn.active {
+  background: var(--taam-espresso-dark);
+  color: var(--taam-gold-shimmer);
+  border-color: var(--taam-gold-primary);
+}
+
+.studio-product-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.studio-product-rating {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+  color: var(--taam-gold-primary);
+  font-size: 0.85rem;
+}
+
+.studio-product-price {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--taam-espresso-dark);
+  margin-bottom: 20px;
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+}
+
+.price-cut {
+  font-size: 1rem;
+  color: var(--taam-espresso-light);
+  text-decoration: line-through;
+  font-weight: 400;
+}
+
+.studio-product-desc {
+  font-size: 0.92rem;
+  color: var(--taam-espresso-muted);
+  line-height: 1.65;
+  margin-bottom: 24px;
+}
+
+/* Material Swatches */
+.material-selector-wrapper {
+  margin-bottom: 28px;
+}
+
+.material-title-label {
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 10px;
+  display: block;
+}
+
+.swatch-group {
+  display: flex;
+  gap: 12px;
+}
+
+.swatch-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 2px solid transparent;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+  cursor: pointer;
+  position: relative;
+  transition: var(--transition-fast);
+}
+
+.swatch-btn.active {
+  border-color: var(--taam-espresso-dark);
+  transform: scale(1.15);
+}
+
+.swatch-gold {
+  background: linear-gradient(135deg, #F3E5AB, #D4AF37, #9A7B38);
+}
+
+.swatch-rose {
+  background: linear-gradient(135deg, #F5D0D5, #B76E79, #8C4751);
+}
+
+.swatch-silver {
+  background: linear-gradient(135deg, #FFFFFF, #D1D5DB, #9CA3AF);
+}
+
+.swatch-btn::after {
+  content: attr(data-tooltip);
+  position: absolute;
+  bottom: -28px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--taam-espresso-dark);
+  color: #fff;
+  font-size: 0.65rem;
+  padding: 2px 6px;
+  border-radius: 4px;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: var(--transition-fast);
+}
+
+.swatch-btn:hover::after {
+  opacity: 1;
+}
+
+/* ==========================================================================
+   CATEGORY CURATION GRID
+   ========================================================================== */
+
+.taam-categories-section {
+  padding: 100px 0;
+  background: var(--taam-cream-bg);
+}
+
+.category-card-luxury {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  height: 380px;
+  box-shadow: var(--shadow-card);
+  transition: var(--transition-smooth);
+  cursor: pointer;
+}
+
+.category-card-luxury img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.category-card-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(24, 21, 19, 0.1) 0%, rgba(24, 21, 19, 0.75) 100%);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 30px;
+  color: #FFFFFF;
+  transition: var(--transition-smooth);
+}
+
+.category-card-overlay h4 {
+  color: #FFFFFF;
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.category-card-overlay p {
+  font-size: 0.85rem;
+  color: var(--taam-gold-shimmer);
+  margin-bottom: 12px;
+  opacity: 0.9;
+}
+
+.category-link-arrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #FFFFFF;
+  transition: var(--transition-fast);
+}
+
+.category-card-luxury:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-hover);
+}
+
+.category-card-luxury:hover img {
+  transform: scale(1.08);
+}
+
+.category-card-luxury:hover .category-link-arrow {
+  color: var(--taam-gold-shimmer);
+  transform: translateX(4px);
+}
+
+/* ==========================================================================
+   FEATURED PRODUCTS CATALOG & FILTER
+   ========================================================================== */
+
+.taam-products-section {
+  padding: 100px 0;
+  background: #FFFFFF;
+}
+
+.filter-nav-pills {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 40px;
+}
+
+.filter-pill-btn {
+  background: var(--taam-cream-bg);
+  border: 1px solid var(--taam-cream-border);
+  color: var(--taam-espresso-rich);
+  padding: 10px 24px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  border-radius: var(--radius-full);
+  transition: var(--transition-fast);
+  cursor: pointer;
+}
+
+.filter-pill-btn:hover,
+.filter-pill-btn.active {
+  background: var(--taam-espresso-dark);
+  color: var(--taam-gold-shimmer);
+  border-color: var(--taam-gold-primary);
+  box-shadow: var(--shadow-subtle);
+}
+
+/* Product Card */
+.product-card-luxury {
+  background: var(--taam-cream-bg);
+  border: 1px solid var(--taam-cream-border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  transition: var(--transition-smooth);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.product-badge-tarnish {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  background: rgba(24, 21, 19, 0.85);
+  color: var(--taam-gold-shimmer);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  padding: 4px 10px;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--taam-gold-primary);
+  z-index: 5;
+  backdrop-filter: blur(4px);
+}
+
+.product-wishlist-toggle {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid var(--taam-cream-border);
+  color: var(--taam-espresso-rich);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.95rem;
+  z-index: 5;
+  cursor: pointer;
+  transition: var(--transition-fast);
+}
+
+.product-wishlist-toggle:hover,
+.product-wishlist-toggle.active {
+  background: #FFF;
+  color: #E63946;
+  transform: scale(1.1);
+}
+
+.product-image-box {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 1 / 1;
+  background: var(--taam-cream-soft);
+}
+
+.product-image-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.product-quick-actions {
+  position: absolute;
+  bottom: -60px;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px;
+  background: linear-gradient(180deg, transparent 0%, rgba(24, 21, 19, 0.7) 100%);
+  transition: var(--transition-smooth);
+}
+
+.product-card-luxury:hover .product-quick-actions {
+  bottom: 0;
+}
+
+.product-card-luxury:hover .product-image-box img {
+  transform: scale(1.06);
+}
+
+.quick-action-btn {
+  background: #FFFFFF;
+  color: var(--taam-espresso-dark);
+  border: none;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  padding: 8px 16px;
+  border-radius: var(--radius-full);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  transition: var(--transition-fast);
+}
+
+.quick-action-btn:hover {
+  background: var(--taam-gold-primary);
+  color: #FFFFFF;
+}
+
+.product-body-content {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.product-category-sub {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--taam-gold-dark);
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.product-name-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: var(--taam-espresso-dark);
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.product-rating-stars {
+  font-size: 0.75rem;
+  color: var(--taam-gold-primary);
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.product-price-row {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 12px;
+  border-top: 1px dashed var(--taam-cream-border);
+}
+
+.product-price-current {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--taam-espresso-dark);
+}
+
+.product-price-old {
+  font-size: 0.85rem;
+  color: var(--taam-espresso-light);
+  text-decoration: line-through;
+  margin-left: 6px;
+}
+
+.add-cart-mini-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--taam-espresso-dark);
+  color: var(--taam-gold-shimmer);
+  border: 1px solid var(--taam-gold-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: var(--transition-fast);
+}
+
+.add-cart-mini-btn:hover {
+  background: var(--taam-gold-gradient);
+  color: var(--taam-espresso-dark);
+  transform: scale(1.1);
+}
+
+.product-card-luxury:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-hover);
+  border-color: var(--taam-gold-light);
+}
+
+/* ==========================================================================
+   "BUILD YOUR CUSTOM GIFT HAMPER" INTERACTIVE BUILDER
+   ========================================================================== */
+
+.taam-hamper-builder-section {
+  padding: 100px 0;
+  background: radial-gradient(circle at 20% 50%, rgba(232, 180, 184, 0.25) 0%, rgba(251, 249, 245, 0.98) 70%), #FBF9F5;
+  border-top: 1px solid var(--taam-cream-border);
+}
+
+.hamper-builder-container {
+  background: #FFFFFF;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--taam-cream-border);
+  box-shadow: var(--shadow-deep);
+  overflow: hidden;
+}
+
+.builder-step-tab-nav {
+  display: flex;
+  border-bottom: 1px solid var(--taam-cream-border);
+  background: var(--taam-cream-soft);
+}
+
+.builder-step-tab {
+  flex: 1;
+  padding: 16px 20px;
+  text-align: center;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--taam-espresso-muted);
+  border-bottom: 3px solid transparent;
+  cursor: pointer;
+  transition: var(--transition-fast);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.builder-step-tab .step-number {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.08);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+}
+
+.builder-step-tab.active {
+  color: var(--taam-espresso-dark);
+  background: #FFFFFF;
+  border-bottom-color: var(--taam-gold-primary);
+}
+
+.builder-step-tab.active .step-number {
+  background: var(--taam-gold-primary);
+  color: #FFFFFF;
+}
+
+.builder-stage-wrapper {
+  padding: 40px;
+}
+
+.builder-options-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.builder-choice-card {
+  border: 2px solid var(--taam-cream-border);
+  border-radius: var(--radius-md);
+  padding: 14px;
+  text-align: center;
+  cursor: pointer;
+  transition: var(--transition-fast);
+  background: var(--taam-cream-bg);
+}
+
+.builder-choice-card img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  border-radius: var(--radius-sm);
+  margin-bottom: 10px;
+}
+
+.builder-choice-card h6 {
+  font-size: 0.85rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.builder-choice-card p.choice-price {
+  font-size: 0.8rem;
+  color: var(--taam-gold-dark);
+  font-weight: 700;
+  margin-bottom: 0;
+}
+
+.builder-choice-card.selected {
+  border-color: var(--taam-gold-primary);
+  background: rgba(243, 229, 171, 0.15);
+  box-shadow: 0 4px 14px rgba(197, 160, 89, 0.25);
+  transform: translateY(-3px);
+}
+
+.hamper-live-summary-card {
+  background: var(--taam-cream-soft);
+  border-radius: var(--radius-md);
+  padding: 30px;
+  border: 1px solid var(--taam-cream-border);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.summary-item-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px dashed var(--taam-cream-border);
+  font-size: 0.88rem;
+}
+
+.summary-total-row {
+  margin-top: auto;
+  padding-top: 20px;
+  border-top: 2px solid var(--taam-gold-primary);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* ==========================================================================
+   ANTI-TARNISH DURABILITY TEST COMPARISON SLIDER
+   ========================================================================== */
+
+.taam-durability-section {
+  padding: 100px 0;
+  background: var(--taam-espresso-dark);
+  color: #FFFFFF;
+  position: relative;
+  overflow: hidden;
+}
+
+.taam-durability-section h2,
+.taam-durability-section h3,
+.taam-durability-section h4 {
+  color: #FFFFFF;
+}
+
+.durability-comparison-container {
+  position: relative;
+  width: 100%;
+  max-width: 800px;
+  height: 420px;
+  margin: 0 auto;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+  border: 1.5px solid rgba(197, 160, 89, 0.4);
+  user-select: none;
+}
+
+.comparison-image-before,
+.comparison-image-after {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+}
+
+.comparison-image-before {
+  background-image: url('../images/hero-banner.jpg');
+  filter: grayscale(0.8) contrast(1.1) brightness(0.75);
+}
+
+.comparison-image-after {
+  background-image: url('../images/hero-banner.jpg');
+  width: 50%;
+  border-right: 3px solid var(--taam-gold-primary);
+  filter: saturate(1.2) brightness(1.05);
+}
+
+.comparison-slider-handle {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 4px;
+  background: var(--taam-gold-gradient);
+  cursor: ew-resize;
+  transform: translateX(-50%);
+  z-index: 10;
+}
+
+.slider-handle-knob {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 46px;
+  height: 46px;
+  background: var(--taam-espresso-dark);
+  border: 2px solid var(--taam-gold-primary);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--taam-gold-shimmer);
+  font-size: 1.1rem;
+  box-shadow: 0 0 16px rgba(197, 160, 89, 0.6);
+}
+
+.comparison-label {
+  position: absolute;
+  bottom: 20px;
+  padding: 6px 14px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  border-radius: var(--radius-full);
+  z-index: 8;
+  backdrop-filter: blur(8px);
+}
+
+.label-before {
+  right: 20px;
+  background: rgba(0, 0, 0, 0.7);
+  color: #E0E0E0;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.label-after {
+  left: 20px;
+  background: rgba(197, 160, 89, 0.9);
+  color: var(--taam-espresso-dark);
+  border: 1px solid var(--taam-gold-shimmer);
+}
+
+/* ==========================================================================
+   INSTAGRAM SHOWCASE & REVIEWS
+   ========================================================================== */
+
+.taam-social-section {
+  padding: 100px 0;
+  background: var(--taam-cream-bg);
+}
+
+.insta-post-card {
+  position: relative;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  aspect-ratio: 1 / 1;
+  box-shadow: var(--shadow-subtle);
+  cursor: pointer;
+}
+
+.insta-post-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.insta-post-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(24, 21, 19, 0.65);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #FFFFFF;
+  opacity: 0;
+  transition: var(--transition-fast);
+  gap: 8px;
+}
+
+.insta-post-overlay i {
+  font-size: 1.8rem;
+  color: var(--taam-gold-shimmer);
+}
+
+.insta-post-card:hover .insta-post-overlay {
+  opacity: 1;
+}
+
+.insta-post-card:hover img {
+  transform: scale(1.08);
+}
+
+/* Testimonial Card */
+.testimonial-card-luxury {
+  background: #FFFFFF;
+  border-radius: var(--radius-md);
+  padding: 32px;
+  border: 1px solid var(--taam-cream-border);
+  box-shadow: var(--shadow-card);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.testimonial-rating {
+  color: var(--taam-gold-primary);
+  font-size: 0.9rem;
+  margin-bottom: 16px;
+}
+
+.testimonial-quote {
+  font-size: 0.95rem;
+  color: var(--taam-espresso-rich);
+  line-height: 1.7;
+  margin-bottom: 24px;
+  flex-grow: 1;
+  font-style: italic;
+}
+
+.testimonial-author-meta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.author-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--taam-cream-soft);
+  border: 1px solid var(--taam-gold-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  color: var(--taam-gold-dark);
+}
+
+/* ==========================================================================
+   FOOTER & WHATSAPP FLOATING WIDGET
+   ========================================================================== */
+
+.taam-footer {
+  background: var(--taam-espresso-dark);
+  color: #CFC5BE;
+  padding: 80px 0 30px 0;
+  border-top: 2px solid var(--taam-gold-primary);
+}
+
+.taam-footer h5 {
+  color: #FFFFFF;
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+  letter-spacing: 0.06em;
+}
+
+.footer-link-list {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-link-list li {
+  margin-bottom: 10px;
+}
+
+.footer-link-list a {
+  color: #B3A8A0;
+  font-size: 0.88rem;
+  transition: var(--transition-fast);
+}
+
+.footer-link-list a:hover {
+  color: var(--taam-gold-shimmer);
+  padding-left: 4px;
+}
+
+.footer-social-icons {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.footer-social-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(197, 160, 89, 0.3);
+  color: var(--taam-gold-shimmer);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  transition: var(--transition-fast);
+}
+
+.footer-social-btn:hover {
+  background: var(--taam-gold-primary);
+  color: var(--taam-espresso-dark);
+  transform: translateY(-3px);
+}
+
+/* Floating WhatsApp Widget */
+.taam-whatsapp-float {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  background: #25D366;
+  color: #FFFFFF;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.8rem;
+  box-shadow: 0 8px 24px rgba(37, 211, 102, 0.4);
+  z-index: 1020;
+  transition: var(--transition-smooth);
+}
+
+.taam-whatsapp-float:hover {
+  transform: scale(1.1) rotate(10deg);
+  color: #FFFFFF;
+}
+
+.whatsapp-float-pulse {
+  position: absolute;
+  inset: -4px;
+  border-radius: 50%;
+  border: 2px solid #25D366;
+  animation: pulseGreen 2s infinite;
+}
+
+@keyframes pulseGreen {
+  0% { transform: scale(1); opacity: 0.8; }
+  100% { transform: scale(1.4); opacity: 0; }
+}
+
+/* ==========================================================================
+   RESPONSIVE DESIGN BREAKPOINTS
+   ========================================================================== */
+
+@media (max-width: 991px) {
+  .hero-3d-wrapper {
+    height: 400px;
+    margin-top: 30px;
+  }
+  .studio-canvas-container {
+    height: 380px;
+  }
+  .studio-details-sidebar {
+    padding: 30px 20px;
+  }
+  .durability-comparison-container {
+    height: 320px;
+  }
+  .category-card-luxury {
+    height: 300px;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero-3d-wrapper {
+    height: 320px;
+  }
+  .hero-cta-group {
+    flex-direction: column;
+    width: 100%;
+  }
+  .hero-cta-group .btn {
+    width: 100%;
+    justify-content: center;
+  }
+  .hero-highlights-row {
+    flex-direction: column;
+    gap: 12px;
+  }
+  .durability-comparison-container {
+    height: 250px;
+  }
+}

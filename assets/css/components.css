@@ -1,0 +1,247 @@
+/* ==========================================================================
+   TAAM JEWELLERY - COMPONENTS & INTERACTIVE UI STYLES
+   ========================================================================== */
+
+/* Luxury Shopping Cart Offcanvas Drawer */
+.taam-cart-offcanvas {
+  width: 420px !important;
+  max-width: 90vw;
+  background: #FFFFFF;
+  border-left: 1px solid var(--taam-cream-border);
+}
+
+.cart-header-luxury {
+  padding: 20px 24px;
+  background: var(--taam-cream-soft);
+  border-bottom: 1px solid var(--taam-cream-border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.cart-header-luxury h5 {
+  margin-bottom: 0;
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.cart-body-items {
+  padding: 24px;
+  overflow-y: auto;
+  flex-grow: 1;
+}
+
+.cart-item-card {
+  display: flex;
+  gap: 16px;
+  padding-bottom: 18px;
+  margin-bottom: 18px;
+  border-bottom: 1px solid var(--taam-cream-border);
+  position: relative;
+}
+
+.cart-item-img {
+  width: 75px;
+  height: 75px;
+  border-radius: var(--radius-sm);
+  object-fit: cover;
+  border: 1px solid var(--taam-cream-border);
+}
+
+.cart-item-info {
+  flex-grow: 1;
+}
+
+.cart-item-title {
+  font-size: 0.9rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+  color: var(--taam-espresso-dark);
+}
+
+.cart-item-variant {
+  font-size: 0.75rem;
+  color: var(--taam-gold-dark);
+  margin-bottom: 8px;
+}
+
+.cart-qty-ctrl {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--taam-cream-border);
+  border-radius: var(--radius-full);
+  background: var(--taam-cream-bg);
+}
+
+.cart-qty-btn {
+  background: transparent;
+  border: none;
+  width: 26px;
+  height: 26px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8rem;
+  cursor: pointer;
+  color: var(--taam-espresso-dark);
+}
+
+.cart-qty-val {
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 0 8px;
+}
+
+.cart-item-price {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--taam-espresso-dark);
+  margin-top: 4px;
+}
+
+.cart-item-remove {
+  position: absolute;
+  top: 0;
+  right: 0;
+  background: transparent;
+  border: none;
+  color: var(--taam-espresso-light);
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: var(--transition-fast);
+}
+
+.cart-item-remove:hover {
+  color: #E63946;
+}
+
+.cart-footer-luxury {
+  padding: 24px;
+  background: var(--taam-cream-soft);
+  border-top: 1px solid var(--taam-cream-border);
+}
+
+.cart-subtotal-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+  color: var(--taam-espresso-dark);
+}
+
+.cart-shipping-notice {
+  font-size: 0.78rem;
+  color: var(--taam-gold-dark);
+  background: rgba(197, 160, 89, 0.15);
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Quick View Modal Luxury Styling */
+.modal-luxury .modal-content {
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--taam-cream-border);
+  box-shadow: var(--shadow-deep);
+  background: #FFFFFF;
+}
+
+.modal-luxury .modal-header {
+  border-bottom: 1px solid var(--taam-cream-border);
+  padding: 18px 24px;
+}
+
+.modal-luxury .btn-close {
+  background-color: var(--taam-cream-soft);
+  padding: 10px;
+  border-radius: 50%;
+}
+
+/* Luxury Toast Notifications */
+.taam-toast-container {
+  position: fixed;
+  bottom: 25px;
+  left: 25px;
+  z-index: 1060;
+}
+
+.taam-toast {
+  background: var(--taam-espresso-dark);
+  color: #FFFFFF;
+  border: 1px solid var(--taam-gold-primary);
+  border-radius: var(--radius-md);
+  padding: 14px 20px;
+  box-shadow: var(--shadow-deep);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 10px;
+  animation: slideToast 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+  min-width: 280px;
+}
+
+.taam-toast i {
+  color: var(--taam-gold-shimmer);
+  font-size: 1.3rem;
+}
+
+@keyframes slideToast {
+  from { transform: translateY(100%); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+/* Custom Modal for Checkout / WhatsApp Direct Order */
+.checkout-modal-summary {
+  background: var(--taam-cream-soft);
+  border-radius: var(--radius-md);
+  padding: 18px;
+  border: 1px solid var(--taam-cream-border);
+  margin-bottom: 20px;
+}
+
+.form-control-luxury {
+  background: #FFFFFF;
+  border: 1.5px solid var(--taam-cream-border);
+  border-radius: var(--radius-sm);
+  padding: 12px 16px;
+  font-size: 0.9rem;
+  color: var(--taam-espresso-dark);
+  transition: var(--transition-fast);
+}
+
+.form-control-luxury:focus {
+  border-color: var(--taam-gold-primary);
+  box-shadow: 0 0 0 3px rgba(197, 160, 89, 0.2);
+  outline: none;
+}
+
+/* Search Overlay */
+.taam-search-modal .modal-content {
+  background: rgba(251, 249, 245, 0.96);
+  backdrop-filter: blur(20px);
+  border: 1px solid var(--taam-gold-primary);
+  border-radius: var(--radius-lg);
+}
+
+.search-input-large {
+  font-family: var(--font-serif);
+  font-size: 1.6rem;
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid var(--taam-gold-primary);
+  border-radius: 0;
+  padding: 16px 0;
+  color: var(--taam-espresso-dark);
+}
+
+.search-input-large:focus {
+  background: transparent;
+  box-shadow: none;
+  border-bottom-color: var(--taam-gold-dark);
+  outline: none;
+}
