@@ -562,6 +562,21 @@
       return;
     }
 
+    // Update modal summary values
+    const modalTotal = document.getElementById('checkout-modal-total');
+    const badgeText = document.querySelector('.cart-count-badge-text');
+    const totalCount = cart.reduce((sum, item) => sum + item.qty, 0);
+    const subtotal = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+
+    if (modalTotal) modalTotal.textContent = `₹${subtotal.toLocaleString('en-IN')}`;
+    if (badgeText) badgeText.textContent = `${totalCount} ${totalCount === 1 ? 'item' : 'items'}`;
+
+    // Close cart drawer if open
+    const cartDrawerEl = document.getElementById('taamCartDrawer');
+    if (cartDrawerEl && typeof bootstrap !== 'undefined') {
+      bootstrap.Offcanvas.getInstance(cartDrawerEl)?.hide();
+    }
+
     const checkoutModalEl = document.getElementById('taamCheckoutModal');
     if (checkoutModalEl && typeof bootstrap !== 'undefined') {
       const modal = new bootstrap.Modal(checkoutModalEl);
@@ -572,29 +587,67 @@
   window.sendWhatsAppOrder = function(event) {
     if (event) event.preventDefault();
 
-    const name = document.getElementById('cust-name')?.value || 'Valued Customer';
-    const phone = document.getElementById('cust-phone')?.value || '';
-    const address = document.getElementById('cust-address')?.value || 'Not provided';
-    const notes = document.getElementById('cust-notes')?.value || 'Standard delivery';
+    if (cart.length === 0) {
+      showToast('Your cart is empty.');
+      return;
+    }
+
+    const name = document.getElementById('cust-name')?.value?.trim() || 'Valued Customer';
+    const phone = document.getElementById('cust-phone')?.value?.trim() || '';
+    const house = document.getElementById('cust-house')?.value?.trim() || '';
+    const street = document.getElementById('cust-street')?.value?.trim() || '';
+    const city = document.getElementById('cust-city')?.value?.trim() || '';
+    const state = document.getElementById('cust-state')?.value?.trim() || '';
+    const pincode = document.getElementById('cust-pincode')?.value?.trim() || '';
+    const notes = document.getElementById('cust-notes')?.value?.trim() || '';
+
+    const fullAddress = `${house}, ${street}, ${city}, ${state} - ${pincode}`;
 
     let total = 0;
-    let itemListText = cart.map((item, idx) => {
+    const itemList = cart.map((item, idx) => {
       const lineTotal = item.price * item.qty;
       total += lineTotal;
-      return `${idx + 1}. *${item.title}* (${item.variant}) - Qty: ${item.qty} | ₹${lineTotal}`;
-    }).join('%0A');
+      return `${idx + 1}. ${item.title} (${item.variant})\n   • Qty: ${item.qty} | Price: ₹${lineTotal.toLocaleString('en-IN')}`;
+    }).join('\n\n');
 
-    const whatsappNumber = '919876543210';
-    const message = `✨ *NEW ORDER - TAAM JEWELLERY & GIFTS* ✨%0A%0A` +
-      `👤 *Customer Name:* ${encodeURIComponent(name)}%0A` +
-      `📞 *Phone:* ${encodeURIComponent(phone)}%0A` +
-      `📍 *Shipping Address:* ${encodeURIComponent(address)}%0A` +
-      `📝 *Special Notes / Gift Message:* ${encodeURIComponent(notes)}%0A%0A` +
-      `🛍️ *ORDER ITEMS:*%0A${itemListText}%0A%0A` +
-      `💰 *Total Amount:* ₹${total}%0A%0A` +
-      `Please confirm my order and share payment details. Thank you!`;
+    const messageText = 
+      `*NEW ORDER - TAAM JEWELLERY & GIFTS*\n` +
+      `----------------------------------------\n` +
+      `*CUSTOMER DETAILS:*\n` +
+      `• Name: ${name}\n` +
+      `• WhatsApp Number: ${phone}\n\n` +
+      `*DELIVERY ADDRESS:*\n` +
+      `• ${fullAddress}\n\n` +
+      (notes !== '' ? `*GIFT NOTE / SPECIAL INSTRUCTION:*\n"${notes}"\n\n` : '') +
+      `*ORDERED ITEMS:*\n` +
+      `${itemList}\n\n` +
+      `----------------------------------------\n` +
+      `*GRAND TOTAL PAYABLE:* ₹${total.toLocaleString('en-IN')}\n` +
+      `----------------------------------------\n\n` +
+      `Please confirm my order and share payment details (UPI/Bank/COD). Thank you!`;
 
-    window.open(`https://wa.me/${whatsappNumber}?text=${message}`, '_blank');
+    const whatsappNumber = '919975651624';
+    const whatsappUrl = `https://api.whatsapp.com/send?phone=${whatsappNumber}&text=${encodeURIComponent(messageText)}`;
+
+    // Open WhatsApp in new tab
+    window.open(whatsappUrl, '_blank');
+
+    // Make cart empty after sending details
+    cart = [];
+    saveCart();
+    updateCartUI();
+    updateWishlistBadge();
+
+    // Reset form & close modal
+    const form = document.querySelector('#taamCheckoutModal form');
+    if (form) form.reset();
+
+    const checkoutModalEl = document.getElementById('taamCheckoutModal');
+    if (checkoutModalEl && typeof bootstrap !== 'undefined') {
+      bootstrap.Modal.getInstance(checkoutModalEl)?.hide();
+    }
+
+    showToast('Order details sent to WhatsApp! Your bag has been emptied. ✨');
   };
 
   // --- 11. CURRENCY FORMATTER & SWITCHER ---

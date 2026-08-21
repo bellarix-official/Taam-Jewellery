@@ -34,91 +34,84 @@
   <!-- Subtle Grain Texture Overlay -->
   <div class="taam-luxury-noise"></div>
 
-  <!-- Announcement Bar -->
-  <aside class="taam-announcement-bar text-center py-2" aria-label="Announcement">
-    <div class="container d-flex justify-content-center align-items-center flex-wrap gap-2">
-      <span><span class="badge-gold-sparkle">✨ 100% Waterproof</span> 18K Anti-Tarnish Real Gold Plating • Free Handmade Bloom Gift Card on ₹999+</span>
-      <a href="https://www.instagram.com/taam_jewellery.gifts" target="_blank" rel="noopener" class="text-decoration-underline ms-2 text-warning font-monospace small">
-        <i class="bi bi-instagram me-1"></i>Follow @taam_jewellery.gifts
-      </a>
+  <!-- Announcement Bar (Desktop Centered / Mobile & Tablet Marquee Scrolling Right-to-Left) -->
+  <aside class="taam-announcement-bar" aria-label="Announcement">
+    <div class="announcement-marquee-track">
+      <div class="announcement-item">
+        <span><span class="badge-gold-sparkle">✨ 100% Waterproof</span> 18K Anti-Tarnish Real Gold Plating • Free Handmade Bloom Gift Card on ₹999+ • Direct WhatsApp: +91 9975651624</span>
+        <a href="https://www.instagram.com/taam_jewellery.gifts" target="_blank" rel="noopener" class="text-decoration-underline ms-2 text-warning font-monospace small">
+          <i class="bi bi-instagram me-1"></i>@taam_jewellery.gifts
+        </a>
+      </div>
+      <!-- Duplicate track for continuous loop in mobile & tablet -->
+      <div class="announcement-item mobile-marquee-duplicate" aria-hidden="true">
+        <span><span class="badge-gold-sparkle">✨ 100% Waterproof</span> 18K Anti-Tarnish Real Gold Plating • Free Handmade Bloom Gift Card on ₹999+ • Direct WhatsApp: +91 9975651624</span>
+        <a href="https://www.instagram.com/taam_jewellery.gifts" target="_blank" rel="noopener" class="text-decoration-underline ms-2 text-warning font-monospace small">
+          <i class="bi bi-instagram me-1"></i>@taam_jewellery.gifts
+        </a>
+      </div>
     </div>
   </aside>
 
-  <!-- Luxury Sticky Navbar -->
-  <header>
-    <nav class="navbar navbar-expand-lg taam-navbar" aria-label="Main Navigation">
-    <div class="container">
-      <!-- Brand Logo & Tagline -->
-      <a class="navbar-brand navbar-brand-wrapper" href="#">
-        <img src="assets/images/logo.jpg" alt="TAAM Jewellery & Gifts Logo" class="brand-logo-img">
-        <div>
-          <h1 class="brand-name-title font-serif">TAAM</h1>
-          <span class="brand-tagline-sub">Jewellery & Gifts</span>
-        </div>
-      </a>
+  <!-- Luxury Mountain Floating Sticky Navbar -->
+  <header class="taam-mountain-navbar-wrapper">
+    <div class="container px-3 px-md-4">
+      <nav class="navbar navbar-expand-lg taam-mountain-navbar" aria-label="Main Navigation">
+        <div class="container-fluid px-2 px-md-3">
+          
+          <!-- Left: Brand Logo & Title -->
+          <a class="navbar-brand navbar-brand-wrapper" href="#">
+            <img src="assets/images/logo.jpg" alt="TAAM Jewellery & Gifts Logo" class="brand-logo-img">
+            <div class="d-flex flex-column">
+              <span class="brand-name-title font-serif">TAAM</span>
+              <span class="brand-tagline-sub">Jewellery & Gifts</span>
+            </div>
+          </a>
 
-      <!-- Mobile Toggler -->
-      <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#taamNavContent" aria-controls="taamNavContent" aria-expanded="false" aria-label="Toggle navigation">
-        <i class="bi bi-list fs-2 text-dark"></i>
-      </button>
-
-      <!-- Nav Links & Actions -->
-      <div class="collapse navbar-collapse" id="taamNavContent">
-        <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-2 text-center">
-          <li class="nav-item">
-            <a class="nav-link taam-nav-link active" href="#taam-hero">Home</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link taam-nav-link" href="#taam-categories">Collections</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link taam-nav-link" href="#taam-spotlight">Featured Piece</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link taam-nav-link" href="#taam-products">Shop Jewellery</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link taam-nav-link" href="#taam-hamper-builder">Hamper Studio</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link taam-nav-link" href="#taam-durability">Anti-Tarnish Test</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link taam-nav-link" href="#taam-reviews">Reviews</a>
-          </li>
-        </ul>
-
-        <!-- Right Action Buttons -->
-        <div class="d-flex align-items-center justify-content-center gap-3">
-          <!-- Currency Selector -->
-          <div class="d-inline-block">
-            <label for="currency-selector" class="visually-hidden">Select Currency</label>
-            <select class="form-select form-select-sm border-warning-subtle shadow-none font-sans" id="currency-selector" aria-label="Currency Selector" style="font-size: 0.8rem; border-radius: 20px; font-weight: 600;">
-              <option value="INR" selected>₹ INR</option>
-              <option value="USD">$ USD</option>
-            </select>
+          <!-- Mobile Right Controls (Cart + Hamburger Toggle) -->
+          <div class="d-flex d-lg-none align-items-center gap-2">
+            <button class="btn-taam-nav-cart" data-bs-toggle="offcanvas" data-bs-target="#taamCartDrawer" aria-label="Shopping Cart">
+              <i class="bi bi-bag"></i>
+              <span class="action-count-badge cart-count-badge">0</span>
+            </button>
+            <button class="navbar-toggler border-0 shadow-none p-1" type="button" data-bs-toggle="collapse" data-bs-target="#taamMountainNavContent" aria-controls="taamMountainNavContent" aria-expanded="false" aria-label="Toggle navigation">
+              <i class="bi bi-list fs-2 text-dark"></i>
+            </button>
           </div>
 
-          <!-- Search Button Trigger -->
-          <button class="nav-action-btn" data-bs-toggle="modal" data-bs-target="#taamSearchModal" aria-label="Search">
-            <i class="bi bi-search"></i>
-          </button>
+          <!-- Middle: Navigation Links -->
+          <div class="collapse navbar-collapse justify-content-center" id="taamMountainNavContent">
+            <ul class="navbar-nav mb-2 mb-lg-0 gap-lg-1 text-center py-2 py-lg-0">
+              <li class="nav-item">
+                <a class="nav-link taam-nav-link active" href="#taam-hero">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link taam-nav-link" href="#taam-categories">Collections</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link taam-nav-link" href="#taam-spotlight">Featured Piece</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link taam-nav-link" href="#taam-durability">Anti-Tarnish Test</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link taam-nav-link" href="#taam-reviews">Reviews</a>
+              </li>
+            </ul>
+          </div>
 
-          <!-- Wishlist Button -->
-          <button class="nav-action-btn" onclick="document.getElementById('taam-products').scrollIntoView({behavior:'smooth'});" aria-label="Wishlist">
-            <i class="bi bi-heart"></i>
-            <span class="action-count-badge wishlist-count-badge">0</span>
-          </button>
+          <!-- Right: Cart Button (Desktop) -->
+          <div class="d-none d-lg-flex align-items-center">
+            <button class="btn-taam-nav-cart" data-bs-toggle="offcanvas" data-bs-target="#taamCartDrawer" aria-label="Shopping Cart">
+              <i class="bi bi-bag-fill text-warning me-2"></i>
+              <span>Bag</span>
+              <span class="action-count-badge cart-count-badge ms-1">0</span>
+            </button>
+          </div>
 
-          <!-- Shopping Cart Drawer Trigger -->
-          <button class="nav-action-btn" data-bs-toggle="offcanvas" data-bs-target="#taamCartDrawer" aria-label="Shopping Cart">
-            <i class="bi bi-bag"></i>
-            <span class="action-count-badge cart-count-badge">0</span>
-          </button>
         </div>
-      </div>
+      </nav>
     </div>
-  </nav>
   </header>
 
   <!-- SECTION 1: LUXURY HERO SECTION -->
@@ -263,7 +256,7 @@
             </div>
             <div>
               <h6 class="feature-title">Direct WhatsApp Dispatch</h6>
-              <p class="feature-subtitle">Fast shipping across India</p>
+              <p class="feature-subtitle">Order on +91 9975651624</p>
             </div>
           </div>
         </div>
@@ -390,7 +383,7 @@
               <!-- Material Color Tone Selector -->
               <div class="material-selector-wrapper mb-4">
                 <span class="material-title-label">Available Metallic Tones:</span>
-                <div class="d-flex gap-2">
+                <div class="d-flex gap-2 flex-wrap">
                   <span class="badge bg-warning text-dark border px-3 py-2"><i class="bi bi-circle-fill text-warning-emphasis me-1"></i>18K Yellow Gold</span>
                   <span class="badge bg-light text-dark border px-3 py-2"><i class="bi bi-circle-fill text-danger-emphasis me-1"></i>Rose Gold</span>
                   <span class="badge bg-light text-dark border px-3 py-2"><i class="bi bi-circle-fill text-secondary me-1"></i>Platinum Silver</span>
@@ -810,7 +803,7 @@
               </h2>
               <div id="faq-collapse-3" class="accordion-collapse collapse" aria-labelledby="faq-heading-3" data-bs-parent="#taamFaqAccordion">
                 <div class="accordion-body text-muted">
-                  You can simply add items or build a custom hamper, click "Order via WhatsApp", and our system will generate a pre-formatted message with your items and custom note. You can directly chat with Tamanna & our team, verify packing photos before shipping, and make payment via UPI / Cards / COD.
+                  You can simply add items or build a custom hamper, click "Order via WhatsApp", and our system will generate a pre-formatted message with your items, delivery address, and custom note directly to our official WhatsApp (+91 9975651624). You can chat with Tamanna & our team, verify packing photos, and make payment via UPI / Cards / COD.
                 </div>
               </div>
             </div>
@@ -855,7 +848,7 @@
             <a href="https://www.instagram.com/taam_jewellery.gifts" target="_blank" rel="noopener" class="footer-social-btn" aria-label="Instagram">
               <i class="bi bi-instagram"></i>
             </a>
-            <a href="https://wa.me/919876543210" target="_blank" rel="noopener" class="footer-social-btn" aria-label="WhatsApp">
+            <a href="https://wa.me/919975651624" target="_blank" rel="noopener" class="footer-social-btn" aria-label="WhatsApp">
               <i class="bi bi-whatsapp"></i>
             </a>
             <a href="#" class="footer-social-btn" aria-label="Pinterest">
@@ -881,7 +874,7 @@
             <li><a href="#taam-durability">Anti-Tarnish Care</a></li>
             <li><a href="#taam-faqAccordion">Shipping & Delivery</a></li>
             <li><a href="#taam-faqAccordion">Returns & Exchange</a></li>
-            <li><a href="https://wa.me/919876543210" target="_blank" rel="noopener">WhatsApp Support</a></li>
+            <li><a href="https://wa.me/919975651624" target="_blank" rel="noopener">WhatsApp: +91 9975651624</a></li>
             <li><a href="#taam-hamper-builder">B2B & Bulk Gifting</a></li>
           </ul>
         </div>
@@ -899,14 +892,14 @@
       </div>
 
       <div class="pt-4 border-top border-secondary border-opacity-25 d-flex flex-wrap justify-content-between align-items-center small text-light opacity-50">
-        <p class="mb-0">© 2026 TAAM Jewellery & Gifts. All Rights Reserved. Crafted with 18K Elegance.</p>
+        <p class="mb-0">© 2026 TAAM Jewellery & Gifts. All Rights Reserved. WhatsApp: +91 9975651624</p>
         <p class="mb-0">Instagram: <a href="https://www.instagram.com/taam_jewellery.gifts" class="text-warning text-decoration-underline" target="_blank" rel="noopener">@taam_jewellery.gifts</a></p>
       </div>
     </div>
   </footer>
 
-  <!-- FLOATING WHATSAPP BUTTON -->
-  <a href="https://wa.me/919876543210?text=Hi%20TAAM%20Jewellery,%20I'm%20interested%20in%20your%20Anti-Tarnish%20collection%20and%20Gift%20Hampers!" target="_blank" rel="noopener" class="taam-whatsapp-float" aria-label="Direct WhatsApp Chat">
+  <!-- FLOATING WHATSAPP BUTTON (UPDATED TO 9975651624) -->
+  <a href="https://wa.me/919975651624?text=Hi%20TAAM%20Jewellery,%20I'm%20interested%20in%20your%20Anti-Tarnish%20collection%20and%20Gift%20Hampers!" target="_blank" rel="noopener" class="taam-whatsapp-float" aria-label="Direct WhatsApp Chat">
     <div class="whatsapp-float-pulse"></div>
     <i class="bi bi-whatsapp"></i>
   </a>
@@ -931,7 +924,7 @@
         <span id="cart-subtotal-val">₹0</span>
       </div>
       <button class="btn btn-taam-primary w-100 py-3" onclick="openWhatsAppCheckout()">
-        <i class="bi bi-whatsapp me-2"></i> Order via WhatsApp Direct
+        <i class="bi bi-whatsapp me-2"></i> Order via WhatsApp
       </button>
     </div>
   </div>
@@ -977,60 +970,103 @@
     </div>
   </div>
 
-  <!-- WHATSAPP CHECKOUT MODAL -->
+  <!-- WHATSAPP CHECKOUT MODAL (FULL USER INFO & COMPLETE ADDRESS CAPTURE) -->
   <div class="modal fade modal-luxury" id="taamCheckoutModal" tabindex="-1" aria-hidden="true">
-    <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
       <div class="modal-content">
-        <div class="modal-header">
-          <h5 class="modal-title font-serif"><i class="bi bi-whatsapp text-success me-2"></i>Direct WhatsApp Dispatch</h5>
+        <div class="modal-header bg-light border-bottom">
+          <div class="d-flex align-items-center gap-2">
+            <i class="bi bi-whatsapp text-success fs-3"></i>
+            <div>
+              <h5 class="modal-title font-serif mb-0">Delivery Details & WhatsApp Order</h5>
+              <small class="text-muted">Direct dispatch to WhatsApp: +91 9975651624</small>
+            </div>
+          </div>
           <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
         </div>
         <div class="modal-body p-4">
-          <p class="small text-muted mb-3">Provide your delivery details below. We'll generate your personalized WhatsApp order message for instant confirmation!</p>
+          <p class="small text-muted mb-3">
+            Please provide your contact and complete delivery address below. We'll generate an official order message and open WhatsApp for instant order confirmation and tracking!
+          </p>
+
           <form onsubmit="sendWhatsAppOrder(event)">
-            <div class="mb-3">
-              <label for="cust-name" class="form-label small fw-bold">Full Name</label>
-              <input type="text" class="form-control form-control-luxury" id="cust-name" placeholder="e.g. Priya Sharma" required>
+            <div class="row g-3">
+              <!-- Full Name -->
+              <div class="col-md-6">
+                <label for="cust-name" class="form-label small fw-bold">Full Name <span class="text-danger">*</span></label>
+                <input type="text" class="form-control form-control-luxury" id="cust-name" placeholder="e.g. Priya Sharma" required>
+              </div>
+
+              <!-- Phone / WhatsApp -->
+              <div class="col-md-6">
+                <label for="cust-phone" class="form-label small fw-bold">WhatsApp Mobile Number <span class="text-danger">*</span></label>
+                <input type="tel" class="form-control form-control-luxury" id="cust-phone" placeholder="e.g. 9975651624" pattern="[0-9]{10}" title="Please enter 10 digit mobile number" required>
+              </div>
+
+              <!-- Flat / House / Building -->
+              <div class="col-md-6">
+                <label for="cust-house" class="form-label small fw-bold">Flat / House No. & Building <span class="text-danger">*</span></label>
+                <input type="text" class="form-control form-control-luxury" id="cust-house" placeholder="e.g. Flat 402, Royal Palms" required>
+              </div>
+
+              <!-- Street / Area / Landmark -->
+              <div class="col-md-6">
+                <label for="cust-street" class="form-label small fw-bold">Street, Area & Landmark <span class="text-danger">*</span></label>
+                <input type="text" class="form-control form-control-luxury" id="cust-street" placeholder="e.g. MG Road, Near City Mall" required>
+              </div>
+
+              <!-- City -->
+              <div class="col-md-4">
+                <label for="cust-city" class="form-label small fw-bold">City <span class="text-danger">*</span></label>
+                <input type="text" class="form-control form-control-luxury" id="cust-city" placeholder="e.g. Pune / Mumbai" required>
+              </div>
+
+              <!-- State -->
+              <div class="col-md-4">
+                <label for="cust-state" class="form-label small fw-bold">State <span class="text-danger">*</span></label>
+                <input type="text" class="form-control form-control-luxury" id="cust-state" placeholder="e.g. Maharashtra" required>
+              </div>
+
+              <!-- Pincode -->
+              <div class="col-md-4">
+                <label for="cust-pincode" class="form-label small fw-bold">Pincode <span class="text-danger">*</span></label>
+                <input type="text" class="form-control form-control-luxury" id="cust-pincode" placeholder="e.g. 411001" pattern="[0-9]{6}" title="6 digit pincode" required>
+              </div>
+
+              <!-- Gift Note / Instructions -->
+              <div class="col-12">
+                <label for="cust-notes" class="form-label small fw-bold">Custom Gift Message / Packaging Note (Optional)</label>
+                <input type="text" class="form-control form-control-luxury" id="cust-notes" placeholder="e.g. Please wrap with satin ribbon for Birthday gift">
+              </div>
+
+              <!-- Order Summary Preview Box -->
+              <div class="col-12">
+                <div class="checkout-modal-summary mt-2 p-3 bg-light rounded-3 border">
+                  <div class="d-flex justify-content-between align-items-center mb-1">
+                    <span class="small fw-bold">Total Items in Bag:</span>
+                    <span class="small fw-bold cart-count-badge-text">0 items</span>
+                  </div>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <span class="small fw-bold">Payable Total:</span>
+                    <span class="fs-5 fw-bold text-dark font-serif" id="checkout-modal-total">₹0</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Submit Button -->
+              <div class="col-12 mt-3">
+                <button type="submit" class="btn btn-taam-primary w-100 py-3">
+                  <i class="bi bi-whatsapp me-2"></i> Confirm Order on WhatsApp
+                </button>
+              </div>
             </div>
-            <div class="mb-3">
-              <label for="cust-phone" class="form-label small fw-bold">Phone / WhatsApp Number</label>
-              <input type="tel" class="form-control form-control-luxury" id="cust-phone" placeholder="e.g. +91 98765 43210" required>
-            </div>
-            <div class="mb-3">
-              <label for="cust-address" class="form-label small fw-bold">Delivery Address & Pincode</label>
-              <textarea class="form-control form-control-luxury" id="cust-address" rows="2" placeholder="Full shipping address with landmark and city" required></textarea>
-            </div>
-            <div class="mb-3">
-              <label for="cust-notes" class="form-label small fw-bold">Custom Gift Note / Instructions</label>
-              <input type="text" class="form-control form-control-luxury" id="cust-notes" placeholder="e.g. Please wrap in gift ribbon">
-            </div>
-            <button type="submit" class="btn btn-taam-primary w-100 py-3">
-              <i class="bi bi-send-check me-2"></i> Submit & Open WhatsApp
-            </button>
           </form>
         </div>
       </div>
     </div>
   </div>
 
-  <!-- SEARCH OVERLAY MODAL -->
-  <div class="modal fade taam-search-modal" id="taamSearchModal" tabindex="-1" aria-hidden="true">
-    <div class="modal-dialog modal-dialog-centered modal-lg">
-      <div class="modal-content p-4">
-        <div class="d-flex justify-content-between align-items-center mb-3">
-          <h5 class="font-serif mb-0">Search TAAM Jewellery & Blooms</h5>
-          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-        </div>
-        <label for="taam-main-search-input" class="visually-hidden">Search Products</label>
-        <input type="text" id="taam-main-search-input" class="search-input-large form-control mb-3" placeholder="Search rings, necklaces, hampers...">
-        <div id="search-results-list" class="mt-2" style="max-height: 350px; overflow-y: auto;">
-          <p class="text-muted text-center py-4">Type above to instantly filter pieces & gifts...</p>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- SCRIPTS: Bootstrap, GSAP & Main Storefront App Logic (Plain, fast, no heavy 3D canvas) -->
+  <!-- SCRIPTS: Bootstrap, GSAP & Main Storefront App Logic -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
